@@ -39,12 +39,13 @@ The no-code route is Webflow's own setting: Page Settings, Open Graph Settings, 
 ## Check it yourself
 
 ```
+node audit/fetch.mjs .cache/live                     # saves the 49 public pages, one request per second
 node tests/test.mjs .cache/live .cache/fixed        # 45 pages, 366 checks
 python3 audit/audit.py --html-dir .cache/live        # counts before
 python3 audit/audit.py --html-dir .cache/fixed       # counts after
 ```
 
-`.cache/live` holds the saved HTML, one file per page (not committed). After deploying, paste any `/for/` link into LinkedIn's Post Inspector or opengraph.xyz; it should show the title, description and image.
+Needs Node 18 or newer and Python 3. The saved HTML is not committed, so the first command downloads it: the URLs are listed in [audit/urls.txt](audit/urls.txt). After deploying, paste any `/for/` link into LinkedIn's Post Inspector or opengraph.xyz; it should show the title, description and image.
 
 ## For the content team (needs a person)
 

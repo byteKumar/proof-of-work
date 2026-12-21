@@ -9,7 +9,7 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.html')).sort()) {
   const html = fs.readFileSync(path.join(dir, f), 'utf8');
   const name = f.slice(0, -5);
   const isFor = name.startsWith('for_');
-  const canon = html.match(/<link href="([^"]+)" rel="canonical">/)[1];
+  const canon = html.match(/<link href="([^"]+)" rel="canonical"\s*\/?>/)[1];
   const pathname = new URL(canon).pathname;
   const out = addShareTags(html, { pathname });
   if (!isFor) { ok(out === html, name + ': non-/for page must be byte-identical'); }
