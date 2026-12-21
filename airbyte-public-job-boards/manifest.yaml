@@ -1,0 +1,191 @@
+version: 7.0.0
+type: DeclarativeSource
+
+# Public job board APIs: Greenhouse Job Board API, Lever Postings API, Ashby Posting API.
+# All three are read-only, need no API key, and are meant to be read by anyone
+# (they are what companies' own careers pages call).
+
+check:
+  type: CheckStream
+  stream_names: [greenhouse_jobs, lever_postings, ashby_postings]
+
+definitions:
+  common_schema: &common_schema
+    $schema: http://json-schema.org/draft-07/schema#
+    type: object
+    additionalProperties: true
+    required: [ats, board, posting_id, posting_title]
+    properties:
+      ats: {type: string}
+      board: {type: string}
+      posting_id: {type: string}
+      posting_title: {type: string}
+      posting_location: {type: [string, "null"]}
+      posting_department: {type: [string, "null"]}
+      posting_url: {type: [string, "null"]}
+      posting_published_at: {type: [string, "null"]}
+
+  not_found_handler: &not_found_handler
+    type: DefaultErrorHandler
+    response_filters:
+      - type: HttpResponseFilter
+        http_codes: [404]
+        action: FAIL
+        failure_type: config_error
+        error_message: "Job board not found. Check the board name in the config (it is the last part of the careers page URL)."
+
+streams:
+  - type: DeclarativeStream
+    name: greenhouse_jobs
+    primary_key: [posting_id]
+    schema_loader:
+      type: InlineSchemaLoader
+      schema: *common_schema
+    retriever:
+      type: SimpleRetriever
+      requester:
+        type: HttpRequester
+        url_base: https://boards-api.greenhouse.io/v1/boards/
+        path: "{{ stream_partition.board }}/jobs"
+        http_method: GET
+        error_handler: *not_found_handler
+      record_selector:
+        type: RecordSelector
+        extractor:
+          type: DpathExtractor
+          field_path: [jobs]
+      partition_router:
+        type: ListPartitionRouter
+        cursor_field: board
+        values: "{{ config.get('greenhouse_boards', []) }}"
+    transformations:
+      - type: AddFields
+        fields:
+          - {path: [ats], value: greenhouse}
+          - {path: [board], value: "{{ stream_partition.board }}"}
+          - {path: [posting_id], value: "greenhouse:{{ stream_partition.board }}:{{ record['id'] }}"}
+          - {path: [posting_title], value: "{{ record['title'] }}"}
+          - {path: [posting_location], value: "{{ record.get('location', {}).get('name') }}"}
+          - {path: [posting_url], value: "{{ record.get('absolute_url') }}"}
+          - {path: [posting_published_at], value: "{{ record.get('first_published') or record.get('updated_at') }}"}
+
+  - type: DeclarativeStream
+    name: lever_postings
+    primary_key: [posting_id]
+    schema_loader:
+      type: InlineSchemaLoader
+      schema: *common_schema
+    retriever:
+      type: SimpleRetriever
+      requester:
+        type: HttpRequester
+        url_base: https://api.lever.co/v0/postings/
+        path: "{{ stream_partition.site }}"
+        http_method: GET
+        request_parameters:
+          mode: json
+        error_handler: *not_found_handler
+      record_selector:
+        type: RecordSelector
+        extractor:
+          type: DpathExtractor
+          field_path: []
+      paginator:
+        type: DefaultPaginator
+        pagination_strategy:
+          type: OffsetIncrement
+          page_size: "{{ config.get('lever_page_size', 100) }}"
+        page_token_option:
+          type: RequestOption
+          inject_into: request_parameter
+          field_name: skip
+        page_size_option:
+          type: RequestOption
+          inject_into: request_parameter
+          field_name: limit
+      partition_router:
+        type: ListPartitionRouter
+        cursor_field: site
+        values: "{{ config.get('lever_sites', []) }}"
+    transformations:
+      - type: AddFields
+        fields:
+          - {path: [ats], value: lever}
+          - {path: [board], value: "{{ stream_partition.site }}"}
+          - {path: [posting_id], value: "lever:{{ stream_partition.site }}:{{ record['id'] }}"}
+          - {path: [posting_title], value: "{{ record['text'] }}"}
+          - {path: [posting_location], value: "{{ record.get('categories', {}).get('location') }}"}
+          - {path: [posting_department], value: "{{ record.get('categories', {}).get('department') or record.get('categories', {}).get('team') }}"}
+          - {path: [posting_url], value: "{{ record.get('hostedUrl') }}"}
+          - {path: [posting_published_at], value: "{{ format_datetime(record['createdAt'], '%Y-%m-%dT%H:%M:%SZ', '%ms') if record.get('createdAt') else None }}"}
+
+  - type: DeclarativeStream
+    name: ashby_postings
+    primary_key: [posting_id]
+    schema_loader:
+      type: InlineSchemaLoader
+      schema: *common_schema
+    retriever:
+      type: SimpleRetriever
+      requester:
+        type: HttpRequester
+        url_base: https://api.ashbyhq.com/posting-api/job-board/
+        path: "{{ stream_partition.board }}"
+        http_method: GET
+        request_parameters:
+          includeCompensation: "true"
+        error_handler: *not_found_handler
+      record_selector:
+        type: RecordSelector
+        extractor:
+          type: DpathExtractor
+          field_path: [jobs]
+      partition_router:
+        type: ListPartitionRouter
+        cursor_field: board
+        values: "{{ config.get('ashby_boards', []) }}"
+    transformations:
+      - type: AddFields
+        fields:
+          - {path: [ats], value: ashby}
+          - {path: [board], value: "{{ stream_partition.board }}"}
+          - {path: [posting_id], value: "ashby:{{ stream_partition.board }}:{{ record['id'] }}"}
+          - {path: [posting_title], value: "{{ record['title'] }}"}
+          - {path: [posting_location], value: "{{ record.get('location') }}"}
+          - {path: [posting_department], value: "{{ record.get('department') }}"}
+          - {path: [posting_url], value: "{{ record.get('jobUrl') }}"}
+          - {path: [posting_published_at], value: "{{ record.get('publishedAt') }}"}
+
+spec:
+  type: Spec
+  connection_specification:
+    $schema: http://json-schema.org/draft-07/schema#
+    type: object
+    title: Public Job Boards (Greenhouse, Lever, Ashby)
+    additionalProperties: true
+    properties:
+      greenhouse_boards:
+        type: array
+        items: {type: string}
+        title: Greenhouse board tokens
+        description: "The part after boards.greenhouse.io/ or job-boards.greenhouse.io/, e.g. databricks"
+        order: 0
+      lever_sites:
+        type: array
+        items: {type: string}
+        title: Lever sites
+        description: "The part after jobs.lever.co/, e.g. leverdemo-8"
+        order: 1
+      ashby_boards:
+        type: array
+        items: {type: string}
+        title: Ashby job boards
+        description: "The part after jobs.ashbyhq.com/, e.g. airbyte"
+        order: 2
+      lever_page_size:
+        type: integer
+        title: Lever page size
+        default: 100
+        minimum: 1
+        maximum: 100
+        order: 3

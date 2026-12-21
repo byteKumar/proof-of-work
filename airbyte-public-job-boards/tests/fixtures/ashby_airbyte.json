@@ -1,0 +1,775 @@
+{
+ "jobs": [
+  {
+   "id": "b59bbc91-fb77-4a08-9c47-0fca7f755942",
+   "title": "Senior Backend Engineer, Agent Infrastructure",
+   "department": "Engineering",
+   "team": "Engineering",
+   "employmentType": "FullTime",
+   "location": "San Francisco",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-11-30T18:11:39.175+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/airbyte/b59bbc91-fb77-4a08-9c47-0fca7f755942",
+   "applyUrl": "https://jobs.ashbyhq.com/airbyte/b59bbc91-fb77-4a08-9c47-0fca7f755942/application",
+   "compensation": {
+    "compensationTierSummary": "$196K \u2013 $235K \u2022 Offers Equity",
+    "scrapeableCompensationSalarySummary": "$196K - $235K",
+    "compensationTiers": [
+     {
+      "id": "fb558afa-1add-4d2f-900c-aab1b1957e06",
+      "tierSummary": "$196K \u2013 $235K \u2022 Offers Equity",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "664aecef-b406-437e-a8f3-7fd0e9cc1f4f",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "72194d7d-b1c6-4358-984e-30d83df834ed",
+        "summary": "$196K \u2013 $235K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 196000,
+        "maxValue": 235000
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 196000,
+      "maxValue": 235000
+     }
+    ]
+   }
+  },
+  {
+   "id": "735d5deb-ba6e-49b2-88ba-5ebdf8d315a0",
+   "title": "Senior Software Engineer, Platform Fullstack",
+   "department": "Engineering",
+   "team": "Engineering",
+   "employmentType": "FullTime",
+   "location": "San Francisco",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-11-14T00:00:50.703+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/airbyte/735d5deb-ba6e-49b2-88ba-5ebdf8d315a0",
+   "applyUrl": "https://jobs.ashbyhq.com/airbyte/735d5deb-ba6e-49b2-88ba-5ebdf8d315a0/application",
+   "compensation": {
+    "compensationTierSummary": "$196K \u2013 $235K \u2022 Offers Equity",
+    "scrapeableCompensationSalarySummary": "$196K - $235K",
+    "compensationTiers": [
+     {
+      "id": "92ca182f-5bf1-45fa-a0f8-5eda23a94b5e",
+      "tierSummary": "$196K \u2013 $235K \u2022 Offers Equity",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "028d3672-626f-43c2-8cb6-0a579860644f",
+        "summary": "$196K \u2013 $235K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 196000,
+        "maxValue": 235000
+       },
+       {
+        "id": "8ce2fbc5-935c-4716-8212-e14fc04636e7",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 196000,
+      "maxValue": 235000
+     },
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "5930fed9-c4f6-43c3-87be-3402c2c46489",
+   "title": "Senior Site Reliability Engineer",
+   "department": "Engineering",
+   "team": "Engineering",
+   "employmentType": "FullTime",
+   "location": "San Francisco",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-11-30T18:11:54.799+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/airbyte/5930fed9-c4f6-43c3-87be-3402c2c46489",
+   "applyUrl": "https://jobs.ashbyhq.com/airbyte/5930fed9-c4f6-43c3-87be-3402c2c46489/application",
+   "compensation": {
+    "compensationTierSummary": "$196K \u2013 $235K \u2022 Offers Equity",
+    "scrapeableCompensationSalarySummary": "$196K - $235K",
+    "compensationTiers": [
+     {
+      "id": "70b82246-8e15-4f7f-aa51-93aa380cbbea",
+      "tierSummary": "$196K \u2013 $235K \u2022 Offers Equity",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "c0e0e712-c8f9-483b-ae02-12bf526eb627",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "5494c9f3-c95c-4c9c-98ca-e4999700c2eb",
+        "summary": "$196K \u2013 $235K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 196000,
+        "maxValue": 235000
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 196000,
+      "maxValue": 235000
+     }
+    ]
+   }
+  },
+  {
+   "id": "9af619c8-163a-4170-bac6-6ceee93558fe",
+   "title": "Enterprise Account Executive",
+   "department": "Sales",
+   "team": "Sales",
+   "employmentType": "FullTime",
+   "location": "Toronto",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-14T21:49:30.969+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "address": {
+    "postalAddress": {
+     "addressCountry": "Canada"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/airbyte/9af619c8-163a-4170-bac6-6ceee93558fe",
+   "applyUrl": "https://jobs.ashbyhq.com/airbyte/9af619c8-163a-4170-bac6-6ceee93558fe/application",
+   "compensation": {
+    "compensationTierSummary": "CA$290K \u2013 CA$350K \u2022 Offers Equity \u2022 Offers Commission",
+    "scrapeableCompensationSalarySummary": "CA$290K - CA$350K",
+    "compensationTiers": [
+     {
+      "id": "d3787f50-b660-4b64-93c3-fd2404b3495d",
+      "tierSummary": "OTE CA$290K \u2013 CA$350K \u2022 Offers Equity \u2022 Offers Commission",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "2406dd8b-de96-41b6-b175-85395674804e",
+        "summary": "OTE CA$290K \u2013 CA$350K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "CAD",
+        "minValue": 290000,
+        "maxValue": 350000
+       },
+       {
+        "id": "281c8767-2a70-4132-a836-d75ac6d30dc3",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "3e2a067b-2eea-42ee-b0d8-4e8d1649a3a8",
+        "summary": "Offers Commission",
+        "compensationType": "Commission",
+        "interval": "1 YEAR",
+        "currencyCode": "CAD",
+        "minValue": null,
+        "maxValue": null
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "CAD",
+      "minValue": 290000,
+      "maxValue": 350000
+     },
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Commission",
+      "interval": "1 YEAR",
+      "currencyCode": "CAD",
+      "minValue": null,
+      "maxValue": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "5e394a39-58d4-43a6-9ce3-3c009a7362c8",
+   "title": "Enterprise Account Executive",
+   "department": "Sales",
+   "team": "Sales",
+   "employmentType": "FullTime",
+   "location": "San Francisco",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-14T21:49:22.881+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/airbyte/5e394a39-58d4-43a6-9ce3-3c009a7362c8",
+   "applyUrl": "https://jobs.ashbyhq.com/airbyte/5e394a39-58d4-43a6-9ce3-3c009a7362c8/application",
+   "compensation": {
+    "compensationTierSummary": "$250K \u2013 $300K \u2022 Offers Equity \u2022 Offers Commission",
+    "scrapeableCompensationSalarySummary": "$250K - $300K",
+    "compensationTiers": [
+     {
+      "id": "640450d4-b652-479a-a95f-19a12fdc8907",
+      "tierSummary": "OTE $250K \u2013 $300K \u2022 Offers Equity \u2022 Offers Commission",
+      "title": "Tier 1 - San Francisco, Los Angeles, Seattle, New York City",
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "887b1e13-5f2a-4a60-aaf6-8dfececcf460",
+        "summary": "OTE $250K \u2013 $300K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 250000,
+        "maxValue": 300000
+       },
+       {
+        "id": "70fc1c40-86c3-4117-b1bf-e72ca3bc151f",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "e9792a99-2041-411d-9bf8-16513d3442ec",
+        "summary": "Offers Commission",
+        "compensationType": "Commission",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": null,
+        "maxValue": null
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 250000,
+      "maxValue": 300000
+     },
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Commission",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": null,
+      "maxValue": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "4fd1cde7-b8c1-4d83-9d62-2c12af216ba5",
+   "title": "Enterprise Account Executive, Growth ",
+   "department": "Sales",
+   "team": "Sales",
+   "employmentType": "FullTime",
+   "location": "San Francisco",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-11-17T21:24:53.112+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/airbyte/4fd1cde7-b8c1-4d83-9d62-2c12af216ba5",
+   "applyUrl": "https://jobs.ashbyhq.com/airbyte/4fd1cde7-b8c1-4d83-9d62-2c12af216ba5/application",
+   "compensation": {
+    "compensationTierSummary": "$250K \u2013 $300K \u2022 Offers Equity \u2022 Offers Commission",
+    "scrapeableCompensationSalarySummary": "$250K - $300K",
+    "compensationTiers": [
+     {
+      "id": "26fdf069-6c2d-49e0-90f0-ed31d69e3e86",
+      "tierSummary": "OTE $250K \u2013 $300K \u2022 Offers Equity \u2022 Offers Commission",
+      "title": "Tier 1 - San Francisco, Los Angeles, Seattle, New York City",
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "1bc52b14-7b3d-4487-b811-14b79f32296e",
+        "summary": "OTE $250K \u2013 $300K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 250000,
+        "maxValue": 300000
+       },
+       {
+        "id": "b8a30c87-9d01-47d4-8143-4f2bd56ce4d9",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "4deae085-2440-4a9c-acf5-6bd9f4f69cdc",
+        "summary": "Offers Commission",
+        "compensationType": "Commission",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": null,
+        "maxValue": null
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 250000,
+      "maxValue": 300000
+     },
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Commission",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": null,
+      "maxValue": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a2a2849-d19c-4344-bcf1-f795ffc90a34",
+   "title": "Enterprise Account Executive, Growth ",
+   "department": "Sales",
+   "team": "Sales",
+   "employmentType": "FullTime",
+   "location": "Toronto",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-11-17T21:24:49.357+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "address": {
+    "postalAddress": {
+     "addressCountry": "Canada"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/airbyte/3a2a2849-d19c-4344-bcf1-f795ffc90a34",
+   "applyUrl": "https://jobs.ashbyhq.com/airbyte/3a2a2849-d19c-4344-bcf1-f795ffc90a34/application",
+   "compensation": {
+    "compensationTierSummary": "CA$290K \u2013 CA$350K \u2022 Offers Equity \u2022 Offers Commission",
+    "scrapeableCompensationSalarySummary": "CA$290K - CA$350K",
+    "compensationTiers": [
+     {
+      "id": "c3d99153-be81-44e0-88a3-059e19d6b0c5",
+      "tierSummary": "OTE CA$290K \u2013 CA$350K \u2022 Offers Equity \u2022 Offers Commission",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "a6781c09-0cf5-41e7-bd38-c1ac5c7b4601",
+        "summary": "OTE CA$290K \u2013 CA$350K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "CAD",
+        "minValue": 290000,
+        "maxValue": 350000
+       },
+       {
+        "id": "561c523c-d5a6-41c5-8717-add01764b672",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "6abbf34a-70cc-452d-a10f-b6e8c52b4e8e",
+        "summary": "Offers Commission",
+        "compensationType": "Commission",
+        "interval": "1 YEAR",
+        "currencyCode": "CAD",
+        "minValue": null,
+        "maxValue": null
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "CAD",
+      "minValue": 290000,
+      "maxValue": 350000
+     },
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Commission",
+      "interval": "1 YEAR",
+      "currencyCode": "CAD",
+      "minValue": null,
+      "maxValue": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "49a74b79-7c2a-455c-b714-84e74121403d",
+   "title": "Staff Backend Engineer, Agent Infrastructure ",
+   "department": "Engineering",
+   "team": "Engineering",
+   "employmentType": "FullTime",
+   "location": "San Francisco",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-11-11T19:39:01.966+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/airbyte/49a74b79-7c2a-455c-b714-84e74121403d",
+   "applyUrl": "https://jobs.ashbyhq.com/airbyte/49a74b79-7c2a-455c-b714-84e74121403d/application",
+   "compensation": {
+    "compensationTierSummary": "$250K \u2013 $280K \u2022 Offers Equity",
+    "scrapeableCompensationSalarySummary": "$250K - $280K",
+    "compensationTiers": [
+     {
+      "id": "13f2b32f-95fd-484f-a6ea-b72816774742",
+      "tierSummary": "$250K \u2013 $280K \u2022 Offers Equity",
+      "title": "San Francisco",
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "b20cbfe0-3b76-45ec-8c32-17d6ac6cb083",
+        "summary": "$250K \u2013 $280K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 250000,
+        "maxValue": 280000
+       },
+       {
+        "id": "db68a9dc-6ee3-4ab0-8231-41e483665f63",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 250000,
+      "maxValue": 280000
+     },
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "fc53d441-aa69-4d69-8cc4-6bd5607ba780",
+   "title": "Senior IT Analyst",
+   "department": "IT & Security",
+   "team": "IT & Security",
+   "employmentType": "FullTime",
+   "location": "San Francisco",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-17T21:17:18.556+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/airbyte/fc53d441-aa69-4d69-8cc4-6bd5607ba780",
+   "applyUrl": "https://jobs.ashbyhq.com/airbyte/fc53d441-aa69-4d69-8cc4-6bd5607ba780/application",
+   "compensation": {
+    "compensationTierSummary": "$108K \u2013 $130K \u2022 Offers Equity",
+    "scrapeableCompensationSalarySummary": "$108K - $130K",
+    "compensationTiers": [
+     {
+      "id": "44d79a5b-8bb7-4024-a2c3-7a0469fc7bab",
+      "tierSummary": "$108K \u2013 $130K \u2022 Offers Equity",
+      "title": "San Francisco",
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "88203b97-0fa7-4690-9869-ba35375f0fc6",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "2a4cdee7-30a6-4a3b-9151-64835e720259",
+        "summary": "$108K \u2013 $130K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 108000,
+        "maxValue": 130000
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 108000,
+      "maxValue": 130000
+     }
+    ]
+   }
+  },
+  {
+   "id": "0fc50764-b7a2-45ab-84a2-80898531f810",
+   "title": "Field Marketing Specialist",
+   "department": "Marketing",
+   "team": "Marketing",
+   "employmentType": "FullTime",
+   "location": "San Francisco",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-10T23:00:45.829+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/airbyte/0fc50764-b7a2-45ab-84a2-80898531f810",
+   "applyUrl": "https://jobs.ashbyhq.com/airbyte/0fc50764-b7a2-45ab-84a2-80898531f810/application",
+   "compensation": {
+    "compensationTierSummary": "$92K \u2013 $110K \u2022 Offers Equity",
+    "scrapeableCompensationSalarySummary": "$92K - $110K",
+    "compensationTiers": [
+     {
+      "id": "e01bf80d-0e9d-482f-ae38-bec740ff6786",
+      "tierSummary": "$92K \u2013 $110K \u2022 Offers Equity",
+      "title": null,
+      "additionalInformation": null,
+      "components": [
+       {
+        "id": "fa926370-8a2c-45c8-a6cb-98d37d5fb160",
+        "summary": "Offers Equity",
+        "compensationType": "EquityPercentage",
+        "interval": "NONE",
+        "currencyCode": null,
+        "minValue": null,
+        "maxValue": null
+       },
+       {
+        "id": "172ef6be-353d-4a89-acca-347e3280c76b",
+        "summary": "$92K \u2013 $110K",
+        "compensationType": "Salary",
+        "interval": "1 YEAR",
+        "currencyCode": "USD",
+        "minValue": 92000,
+        "maxValue": 110000
+       }
+      ]
+     }
+    ],
+    "summaryComponents": [
+     {
+      "compensationType": "EquityPercentage",
+      "interval": "NONE",
+      "currencyCode": null,
+      "minValue": null,
+      "maxValue": null
+     },
+     {
+      "compensationType": "Salary",
+      "interval": "1 YEAR",
+      "currencyCode": "USD",
+      "minValue": 92000,
+      "maxValue": 110000
+     }
+    ]
+   }
+  }
+ ],
+ "apiVersion": "1"
+}

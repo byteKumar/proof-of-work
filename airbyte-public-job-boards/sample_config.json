@@ -1,0 +1,5 @@
+{
+  "greenhouse_boards": ["databricks"],
+  "lever_sites": ["leverdemo-8"],
+  "ashby_boards": ["airbyte"]
+}
