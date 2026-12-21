@@ -1,0 +1,18 @@
+LIVE PAGE (fetched Dec 21 2026): https://www.superdial.com/for/gastro-health
+<title>SuperDial for Gastro Health</title>
+<meta content="How SuperDial's voice AI agents handle payer calls for Gastro Health." name="description">
+<link href="https://www.superdial.com/for/gastro-health" rel="canonical">
+
+AFTER THE FIX (test run on the saved page)
+<title>SuperDial for Gastro Health</title>
+<meta content="How SuperDial's voice AI agents handle payer calls for Gastro Health." name="description">
+<link href="https://www.superdial.com/for/gastro-health" rel="canonical">
+<meta content="SuperDial for Gastro Health" property="og:title">
+<meta content="How SuperDial's voice AI agents handle payer calls for Gastro Health." property="og:description">
+<meta content="https://www.superdial.com/for/gastro-health" property="og:url">
+<meta content="https://cdn.prod.website-files.com/6a295c5ee7351e54c6d2a237/6a66f67df4c11ba71463b5e3_OG%20Superdial%20v2.png" property="og:image">
+<meta content="website" property="og:type">
+<meta content="SuperDial for Gastro Health" name="twitter:title">
+<meta content="How SuperDial's voice AI agents handle payer calls for Gastro Health." name="twitter:description">
+<meta content="https://cdn.prod.website-files.com/6a295c5ee7351e54c6d2a237/6a66f67df4c11ba71463b5e3_OG%20Superdial%20v2.png" name="twitter:image">
+<meta content="summary_large_image" name="twitter:card">
