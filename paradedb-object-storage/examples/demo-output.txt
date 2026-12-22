@@ -1,0 +1,9 @@
+1. Upload a receipt and insert the invoice in ONE transaction
+   committed object c5dd8fd2-6ce6-47d2-9e7b-d9124517c10f size 16
+2. A failed request rolls back the file too
+   rows for inv-2.pdf: 0
+   orphan bytes removed by gc: 1
+3. Postgres refuses to delete a file an invoice still needs
+   ForeignKeyViolation: delete blocked
+4. Files are just rows, so you can JOIN and filter them
+   (1, Decimal('42.00'), '2026/inv-1.pdf', 16, 'Acme')
