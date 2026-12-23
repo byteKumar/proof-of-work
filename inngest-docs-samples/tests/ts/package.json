@@ -1,0 +1,9 @@
+{
+  "name": "inngest-docs-samples-ts-check",
+  "private": true,
+  "description": "Type-checks the flagged TypeScript docs samples against the current SDK",
+  "dependencies": {
+    "inngest": "4.28.1",
+    "typescript": "5.9.3"
+  }
+}

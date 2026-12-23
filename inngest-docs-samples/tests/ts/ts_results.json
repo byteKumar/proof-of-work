@@ -1,0 +1,74 @@
+[
+ {
+  "page": "pages/docs/reference/typescript/v4/functions/rate-limit.mdx",
+  "line": 105,
+  "before_errors": [
+   "TS2339: Property 'user' does not exist on type 'ReceivedEvent<\"service/check.failed\", BasicDataAny> | ReceivedEvent<\"inngest/function.invoked\", BasicDataAny>'."
+  ],
+  "after_errors": [],
+  "helpers_declared_any": [
+   "resend"
+  ],
+  "pass": true
+ },
+ {
+  "page": "pages/docs/durable-execution/durable-agents/human-in-the-loop.mdx",
+  "line": 292,
+  "before_errors": [
+   "TS2322: Type '\"tool\"' is not assignable to type '\"user\"'.",
+   "TS2322: Type '\"tool\"' is not assignable to type '\"user\"'."
+  ],
+  "after_errors": [],
+  "helpers_declared_any": [
+   "allTools",
+   "callLLM",
+   "executeTool",
+   "sendSlackMessage"
+  ],
+  "pass": true
+ },
+ {
+  "page": "pages/docs/features/inngest-functions/error-retries/inngest-errors.mdx",
+  "line": 21,
+  "before_errors": [
+   "TS2339: Property 'itemId' does not exist on type 'ReceivedEvent<\"store/import.requested\", BasicDataAny> | ReceivedEvent<\"inngest/function.invoked\", BasicDataAny>'.",
+   "TS2304: Cannot find name 'step'.",
+   "TS2339: Property 'itemId' does not exist on type 'ReceivedEvent<\"store/import.requested\", BasicDataAny> | ReceivedEvent<\"inngest/function.invoked\", BasicDataAny>'."
+  ],
+  "after_errors": [],
+  "helpers_declared_any": [],
+  "pass": true
+ },
+ {
+  "page": "pages/docs/features/inngest-functions/error-retries/inngest-errors.mdx",
+  "line": 442,
+  "before_errors": [
+   "TS2304: Cannot find name 'step'."
+  ],
+  "after_errors": [],
+  "helpers_declared_any": [],
+  "pass": true
+ },
+ {
+  "page": "pages/docs/examples/fetch.mdx",
+  "line": 59,
+  "before_errors": [
+   "TS2554: Expected 3 arguments, but got 2."
+  ],
+  "after_errors": [],
+  "helpers_declared_any": [
+   "response"
+  ],
+  "pass": true
+ },
+ {
+  "page": "pages/docs/faq.mdx",
+  "line": 136,
+  "before_errors": [
+   "TS2345: Argument of type '{ fetch: { (input: RequestInfo | URL, init?: RequestInit): Promise<Response>; (input: string | URL | Request, init?: RequestInit): Promise<Response>; }; }' is not assignable to parameter of type 'ClientOptions'."
+  ],
+  "after_errors": [],
+  "helpers_declared_any": [],
+  "pass": true
+ }
+]

@@ -1,0 +1,1273 @@
+{
+ "samples": 1047,
+ "compiled_clean": 519,
+ "not_parsable_as_a_program": 380,
+ "with_errors": 148,
+ "pages_with_errors": 67,
+ "report": [
+  {
+   "file": "pages/docs/agent-evals/deferred-scoring.mdx",
+   "line": 152,
+   "case": "s0005.ts",
+   "errors": [
+    "TS2322: Type 'unknown' is not assignable to type 'ScoreValue'.",
+    "TS2322: Type 'unknown' is not assignable to type 'ScoreValue'."
+   ]
+  },
+  {
+   "file": "pages/docs/agent-evals/guides/llm-judge.mdx",
+   "line": 63,
+   "case": "s0015.ts",
+   "errors": [
+    "TS2749: 'Step' refers to a value, but is being used as a type here. Did you mean 'typeof Step'?",
+    "TS2749: 'Step' refers to a value, but is being used as a type here. Did you mean 'typeof Step'?"
+   ]
+  },
+  {
+   "file": "pages/docs/agent-evals/guides/llm-judge.mdx",
+   "line": 131,
+   "case": "s0017.ts",
+   "errors": [
+    "TS2339: Property 'score' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'.",
+    "TS2339: Property 'score' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'.",
+    "TS2339: Property 'score' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'."
+   ]
+  },
+  {
+   "file": "pages/docs/agent-evals/guides/user-feedback.mdx",
+   "line": 48,
+   "case": "s0019.ts",
+   "errors": [
+    "TS2339: Property 'runId' does not exist on type 'unknown'."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/durable-agents/agent-tool-loops.mdx",
+   "line": 223,
+   "case": "s0073.ts",
+   "errors": [
+    "TS2588: Cannot assign to 'done' because it is a constant."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/durable-agents/human-in-the-loop.mdx",
+   "line": 292,
+   "case": "s0080.ts",
+   "errors": [
+    "TS2322: Type '\"tool\"' is not assignable to type '\"user\"'.",
+    "TS2322: Type '\"tool\"' is not assignable to type '\"user\"'."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/durable-agents/sub-agent-delegation.mdx",
+   "line": 99,
+   "case": "s0089.ts",
+   "errors": [
+    "TS2339: Property 'response' does not exist on type '{}'.",
+    "TS2353: Object literal may only specify known properties, and 'tool_calls' does not exist in type '{ role: string; content: any; }'."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/durable-endpoints/index.mdx",
+   "line": 60,
+   "case": "s0099.ts",
+   "errors": [
+    "TS2709: Cannot use namespace 'NextRequest' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/durable-endpoints/streaming.mdx",
+   "line": 36,
+   "case": "s0100.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/guides-and-advanced/middleware/dependency-injection.mdx",
+   "line": 51,
+   "case": "s0185.ts",
+   "errors": [
+    "TS2339: Property 'prisma' does not exist on type 'ContextWithTriggers<{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }, [...], Omit<...> & { ...; }>'."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/guides-and-advanced/writing-expressions.mdx",
+   "line": 35,
+   "case": "s0196.ts",
+   "errors": [
+    "TS2349: This expression is not callable."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/guides-and-advanced/writing-expressions.mdx",
+   "line": 71,
+   "case": "s0198.ts",
+   "errors": [
+    "TS2349: This expression is not callable."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/guides-and-advanced/writing-expressions.mdx",
+   "line": 88,
+   "case": "s0200.ts",
+   "errors": [
+    "TS2349: This expression is not callable."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/primitives/metadata.mdx",
+   "line": 22,
+   "case": "s0226.ts",
+   "errors": [
+    "TS2339: Property 'metadata' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/primitives/metadata.mdx",
+   "line": 163,
+   "case": "s0232.ts",
+   "errors": [
+    "TS2339: Property 'metadata' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'.",
+    "TS2339: Property 'metadata' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'.",
+    "TS2339: Property 'metadata' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/primitives/metadata.mdx",
+   "line": 198,
+   "case": "s0233.ts",
+   "errors": [
+    "TS2339: Property 'metadata' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/primitives/step-subscribe.mdx",
+   "line": 31,
+   "case": "s0243.ts",
+   "errors": [
+    "TS2339: Property 'subscribe' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'."
+   ]
+  },
+  {
+   "file": "pages/docs/durable-execution/primitives/step-subscribe.mdx",
+   "line": 188,
+   "case": "s0247.ts",
+   "errors": [
+    "TS2304: Cannot find name 'step'."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/durable-endpoints.mdx",
+   "line": 62,
+   "case": "s0266.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'.",
+    "TS2709: Cannot use namespace 'NextRequest' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/durable-endpoints.mdx",
+   "line": 89,
+   "case": "s0267.ts",
+   "errors": [
+    "TS2868: Cannot find name 'Bun'. Do you need to install type definitions for Bun? Try `npm i --save-dev @types/bun` and then add 'bun' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/durable-endpoints.mdx",
+   "line": 250,
+   "case": "s0270.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'.",
+    "TS2709: Cannot use namespace 'NextRequest' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/durable-endpoints.mdx",
+   "line": 287,
+   "case": "s0271.ts",
+   "errors": [
+    "TS2868: Cannot find name 'Bun'. Do you need to install type definitions for Bun? Try `npm i --save-dev @types/bun` and then add 'bun' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/fetch.mdx",
+   "line": 59,
+   "case": "s0280.ts",
+   "errors": [
+    "TS2554: Expected 3 arguments, but got 2."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/middleware/cloudflare-workers-environment-variables.mdx",
+   "line": 26,
+   "case": "s0283.ts",
+   "errors": [
+    "TS2749: 'Env' refers to a value, but is being used as a type here. Did you mean 'typeof Env'?",
+    "TS2749: 'Env' refers to a value, but is being used as a type here. Did you mean 'typeof Env'?"
+   ]
+  },
+  {
+   "file": "pages/docs/examples/middleware/cloudflare-workers-environment-variables.mdx",
+   "line": 59,
+   "case": "s0284.ts",
+   "errors": [
+    "TS2749: 'R2Bucket' refers to a value, but is being used as a type here. Did you mean 'typeof R2Bucket'?",
+    "TS2709: Cannot use namespace 'Context' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/middleware/cloudflare-workers-environment-variables.mdx",
+   "line": 104,
+   "case": "s0285.ts",
+   "errors": [
+    "TS2339: Property 'env' does not exist on type 'ContextWithTriggers<{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }, [...], Omit<...> & { ...; }>'."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/open-telemetry.mdx",
+   "line": 250,
+   "case": "s0292.ts",
+   "errors": [
+    "TS2339: Property 'tracer' does not exist on type 'ContextWithTriggers<{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }, [...], Omit<...> & { ...; }>'."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/open-telemetry.mdx",
+   "line": 263,
+   "case": "s0293.ts",
+   "errors": [
+    "TS2339: Property 'tracer' does not exist on type 'ContextWithTriggers<{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }, [...], Omit<...> & { ...; }>'."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/realtime.mdx",
+   "line": 29,
+   "case": "s0295.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/realtime.mdx",
+   "line": 218,
+   "case": "s0300.ts",
+   "errors": [
+    "TS2555: Expected at least 2 arguments, but got 0."
+   ]
+  },
+  {
+   "file": "pages/docs/examples/track-failures-in-datadog.mdx",
+   "line": 21,
+   "case": "s0303.ts",
+   "errors": [
+    "TS2694: Namespace '\"@datadog/datadog-api-client\"' has no exported member 'EventsApiCreateEventRequest'."
+   ]
+  },
+  {
+   "file": "pages/docs/faq.mdx",
+   "line": 136,
+   "case": "s0306.ts",
+   "errors": [
+    "TS2345: Argument of type '{ fetch: { (input: RequestInfo | URL, init?: RequestInit): Promise<Response>; (input: string | URL | Request, init?: RequestInit): Promise<Response>; }; }' is not assignable to parameter of type 'ClientOptions'."
+   ]
+  },
+  {
+   "file": "pages/docs/features/inngest-functions/error-retries/inngest-errors.mdx",
+   "line": 21,
+   "case": "s0307.ts",
+   "errors": [
+    "TS2339: Property 'itemId' does not exist on type 'ReceivedEvent<\"inngest/function.invoked\", BasicDataAny> | ReceivedEvent<\"store/import.requested\", BasicDataAny>'.",
+    "TS2304: Cannot find name 'step'.",
+    "TS2339: Property 'itemId' does not exist on type 'ReceivedEvent<\"inngest/function.invoked\", BasicDataAny> | ReceivedEvent<\"store/import.requested\", BasicDataAny>'."
+   ]
+  },
+  {
+   "file": "pages/docs/features/inngest-functions/error-retries/inngest-errors.mdx",
+   "line": 390,
+   "case": "s0314.ts",
+   "errors": [
+    "TS2304: Cannot find name 'logger'."
+   ]
+  },
+  {
+   "file": "pages/docs/features/inngest-functions/error-retries/inngest-errors.mdx",
+   "line": 442,
+   "case": "s0315.ts",
+   "errors": [
+    "TS2304: Cannot find name 'step'."
+   ]
+  },
+  {
+   "file": "pages/docs/features/middleware/dependency-injection.mdx",
+   "line": 37,
+   "case": "s0327.ts",
+   "errors": [
+    "TS2345: Argument of type '{ name: string; triggers: { event: \"app/user.create\"; }; }' is not assignable to parameter of type 'CreateFunctionInput<undefined, { readonly event: \"app/user.create\"; }, HandlerWithTriggers<{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { ...; }) => void) | undefined; }) => Promise<...>; ... 13 more ...; fetch: StepFetch; }, [...], Omit...'.",
+    "TS2339: Property 'openai' does not exist on type 'ContextWithTriggers<{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }, [...], Omit<...> & { ...; }>'."
+   ]
+  },
+  {
+   "file": "pages/docs/features/middleware/dependency-injection.mdx",
+   "line": 111,
+   "case": "s0330.ts",
+   "errors": [
+    "TS2345: Argument of type '{ name: string; triggers: { event: \"app/user.create\"; }; }' is not assignable to parameter of type 'CreateFunctionInput<undefined, { readonly event: \"app/user.create\"; }, HandlerWithTriggers<{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { ...; }) => void) | undefined; }) => Promise<...>; ... 13 more ...; fetch: StepFetch; }, [...], Omit...'.",
+    "TS2339: Property 'openai' does not exist on type 'ContextWithTriggers<{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }, [...], Omit<...> & { ...; }>'."
+   ]
+  },
+  {
+   "file": "pages/docs/functions/concurrency.mdx",
+   "line": 18,
+   "case": "s0335.ts",
+   "errors": [
+    "TS2554: Expected 2 arguments, but got 1."
+   ]
+  },
+  {
+   "file": "pages/docs/functions/references.mdx",
+   "line": 11,
+   "case": "s0337.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'computePi'.",
+    "TS2395: Individual declarations in merged declaration 'computePi' must be all exported or all local.",
+    "TS2395: Individual declarations in merged declaration 'computePi' must be all exported or all local."
+   ]
+  },
+  {
+   "file": "pages/docs/getting-started/astro-quick-start.mdx",
+   "line": 336,
+   "case": "s0347.ts",
+   "errors": [
+    "TS2709: Cannot use namespace 'APIRoute' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/getting-started/nestjs-quick-start.mdx",
+   "line": 143,
+   "case": "s0358.ts",
+   "errors": [
+    "TS2347: Untyped function calls may not accept type arguments.",
+    "TS2709: Cannot use namespace 'NestExpressApplication' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/getting-started/nextjs-quick-start.mdx",
+   "line": 220,
+   "case": "s0369.ts",
+   "errors": [
+    "TS2709: Cannot use namespace 'NextApiRequest' as a type.",
+    "TS2709: Cannot use namespace 'NextApiResponse' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/guides/mergent-migration.mdx",
+   "line": 69,
+   "case": "s0382.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/guides/mergent-migration.mdx",
+   "line": 98,
+   "case": "s0384.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/guides/mergent-migration.mdx",
+   "line": 123,
+   "case": "s0385.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/guides/mergent-migration.mdx",
+   "line": 216,
+   "case": "s0389.ts",
+   "errors": [
+    "TS2339: Property 'email' does not exist on type '{} | CronEventData'."
+   ]
+  },
+  {
+   "file": "pages/docs/guides/resend-webhook-events.mdx",
+   "line": 146,
+   "case": "s0391.ts",
+   "errors": [
+    "TS2503: Cannot find namespace 'React'."
+   ]
+  },
+  {
+   "file": "pages/docs/guides/user-defined-workflows.mdx",
+   "line": 65,
+   "case": "s0398.ts",
+   "errors": [
+    "TS2709: Cannot use namespace 'PublicEngineAction' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/custom-models.mdx",
+   "line": 21,
+   "case": "s0416.ts",
+   "errors": [
+    "TS2749: 'ModelMessage' refers to a value, but is being used as a type here. Did you mean 'typeof ModelMessage'?",
+    "TS2749: 'ToolJsonDefinition' refers to a value, but is being used as a type here. Did you mean 'typeof ToolJsonDefinition'?",
+    "TS2749: 'BriefingParts' refers to a value, but is being used as a type here. Did you mean 'typeof BriefingParts'?",
+    "TS2749: 'AgentUsage' refers to a value, but is being used as a type here. Did you mean 'typeof AgentUsage'?",
+    "TS2749: 'Json' refers to a value, but is being used as a type here. Did you mean 'typeof Json'?"
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/custom-models.mdx",
+   "line": 82,
+   "case": "s0419.ts",
+   "errors": [
+    "TS2694: Namespace '\"openai\"' has no exported member 'Chat'.",
+    "TS2709: Cannot use namespace 'OpenAI' as a type.",
+    "TS2694: Namespace '\"openai\"' has no exported member 'Chat'."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/recipes/issue-triage.mdx",
+   "line": 69,
+   "case": "s0468.ts",
+   "errors": [
+    "TS2347: Untyped function calls may not accept type arguments."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/reference-sandboxes.mdx",
+   "line": 181,
+   "case": "s0504.ts",
+   "errors": [
+    "TS2749: 'DurableSandbox' refers to a value, but is being used as a type here. Did you mean 'typeof DurableSandbox'?",
+    "TS2749: 'DurableSandbox' refers to a value, but is being used as a type here. Did you mean 'typeof DurableSandbox'?",
+    "TS2749: 'DurableSandbox' refers to a value, but is being used as a type here. Did you mean 'typeof DurableSandbox'?",
+    "TS2749: 'PushResult' refers to a value, but is being used as a type here. Did you mean 'typeof PushResult'?"
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/reference-sandboxes.mdx",
+   "line": 387,
+   "case": "s0509.ts",
+   "errors": [
+    "TS2749: 'Secret' refers to a value, but is being used as a type here. Did you mean 'typeof Secret'?",
+    "TS2749: 'Secret' refers to a value, but is being used as a type here. Did you mean 'typeof Secret'?",
+    "TS2749: 'Secret' refers to a value, but is being used as a type here. Did you mean 'typeof Secret'?"
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/reference-sandboxes.mdx",
+   "line": 524,
+   "case": "s0514.ts",
+   "errors": [
+    "TS2749: 'SandboxHandle' refers to a value, but is being used as a type here. Did you mean 'typeof SandboxHandle'?",
+    "TS2749: 'Sandbox' refers to a value, but is being used as a type here. Did you mean 'typeof Sandbox'?"
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/reference-sandboxes.mdx",
+   "line": 932,
+   "case": "s0532.ts",
+   "errors": [
+    "TS2749: 'SandboxCreateOptions' refers to a value, but is being used as a type here. Did you mean 'typeof SandboxCreateOptions'?",
+    "TS2749: 'DurableSandbox' refers to a value, but is being used as a type here. Did you mean 'typeof DurableSandbox'?",
+    "TS2749: 'SandboxListOptions' refers to a value, but is being used as a type here. Did you mean 'typeof SandboxListOptions'?",
+    "TS2749: 'SandboxListResult' refers to a value, but is being used as a type here. Did you mean 'typeof SandboxListResult'?",
+    "TS2749: 'DurableSandbox' refers to a value, but is being used as a type here. Did you mean 'typeof DurableSandbox'?",
+    "TS2749: 'DurableSandbox' refers to a value, but is being used as a type here. Did you mean 'typeof DurableSandbox'?"
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/reference.mdx",
+   "line": 262,
+   "case": "s0542.ts",
+   "errors": [
+    "TS2749: 'AnnouncedCard' refers to a value, but is being used as a type here. Did you mean 'typeof AnnouncedCard'?",
+    "TS2749: 'StartedThread' refers to a value, but is being used as a type here. Did you mean 'typeof StartedThread'?",
+    "TS2749: 'ThreadHandle' refers to a value, but is being used as a type here. Did you mean 'typeof ThreadHandle'?"
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/reference.mdx",
+   "line": 665,
+   "case": "s0555.ts",
+   "errors": [
+    "TS2749: 'ModelMessage' refers to a value, but is being used as a type here. Did you mean 'typeof ModelMessage'?",
+    "TS2749: 'AgentToolChoice' refers to a value, but is being used as a type here. Did you mean 'typeof AgentToolChoice'?",
+    "TS2749: 'ToolJsonDefinition' refers to a value, but is being used as a type here. Did you mean 'typeof ToolJsonDefinition'?",
+    "TS2749: 'BriefingParts' refers to a value, but is being used as a type here. Did you mean 'typeof BriefingParts'?",
+    "TS2749: 'ModelMessage' refers to a value, but is being used as a type here. Did you mean 'typeof ModelMessage'?",
+    "TS2749: 'AgentToolCall' refers to a value, but is being used as a type here. Did you mean 'typeof AgentToolCall'?",
+    "TS2749: 'AgentUsage' refers to a value, but is being used as a type here. Did you mean 'typeof AgentUsage'?",
+    "TS2749: 'Json' refers to a value, but is being used as a type here. Did you mean 'typeof Json'?",
+    "TS2391: Function implementation is missing or not immediately following the declaration.",
+    "TS2749: 'ModelValue' refers to a value, but is being used as a type here. Did you mean 'typeof ModelValue'?"
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/reference.mdx",
+   "line": 718,
+   "case": "s0557.ts",
+   "errors": [
+    "TS2749: 'JsonSchema' refers to a value, but is being used as a type here. Did you mean 'typeof JsonSchema'?"
+   ]
+  },
+  {
+   "file": "pages/docs/labs/agents/workers.mdx",
+   "line": 101,
+   "case": "s0606.ts",
+   "errors": [
+    "TS2345: Argument of type '[Request, Record<string, string | undefined>]' is not assignable to parameter of type '[({ request: Request; env: Record<string, string | undefined>; } | undefined)?] & [(Request | undefined)?, (Record<string, string | undefined> | undefined)?] & PagesHandlerArgs'."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/caching.mdx",
+   "line": 17,
+   "case": "s0608.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/caching.mdx",
+   "line": 35,
+   "case": "s0609.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/commands.mdx",
+   "line": 17,
+   "case": "s0612.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/commands.mdx",
+   "line": 60,
+   "case": "s0615.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/concepts.mdx",
+   "line": 21,
+   "case": "s0616.ts",
+   "errors": [
+    "TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/concepts.mdx",
+   "line": 45,
+   "case": "s0618.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/concepts.mdx",
+   "line": 64,
+   "case": "s0620.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/concepts.mdx",
+   "line": 75,
+   "case": "s0621.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/concepts.mdx",
+   "line": 86,
+   "case": "s0622.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/jobs.mdx",
+   "line": 19,
+   "case": "s0624.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/jobs.mdx",
+   "line": 49,
+   "case": "s0626.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/jobs.mdx",
+   "line": 70,
+   "case": "s0627.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/machines.mdx",
+   "line": 33,
+   "case": "s0628.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/machines.mdx",
+   "line": 69,
+   "case": "s0629.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/pipelines.mdx",
+   "line": 19,
+   "case": "s0632.ts",
+   "errors": [
+    "TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/pipelines.mdx",
+   "line": 80,
+   "case": "s0635.ts",
+   "errors": [
+    "TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/reference.mdx",
+   "line": 35,
+   "case": "s0640.ts",
+   "errors": [
+    "TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/reference.mdx",
+   "line": 136,
+   "case": "s0644.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/reference.mdx",
+   "line": 216,
+   "case": "s0647.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/reference.mdx",
+   "line": 251,
+   "case": "s0648.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/reference.mdx",
+   "line": 280,
+   "case": "s0649.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/reference.mdx",
+   "line": 321,
+   "case": "s0651.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/reference.mdx",
+   "line": 377,
+   "case": "s0653.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/labs/ci/reference.mdx",
+   "line": 566,
+   "case": "s0658.ts",
+   "errors": [
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig.",
+    "TS2592: Cannot find name '$'. Do you need to install type definitions for jQuery? Try `npm i --save-dev @types/jquery` and then add 'jquery' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/learn/serving-inngest-functions.mdx",
+   "line": 146,
+   "case": "s0662.ts",
+   "errors": [
+    "TS2868: Cannot find name 'Bun'. Do you need to install type definitions for Bun? Try `npm i --save-dev @types/bun` and then add 'bun' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/learn/serving-inngest-functions.mdx",
+   "line": 588,
+   "case": "s0677.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'.",
+    "TS2347: Untyped function calls may not accept type arguments.",
+    "TS2709: Cannot use namespace 'NestExpressApplication' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/learn/serving-inngest-functions.mdx",
+   "line": 732,
+   "case": "s0683.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/learn/serving-inngest-functions.mdx",
+   "line": 755,
+   "case": "s0684.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/learn/serving-inngest-functions.mdx",
+   "line": 777,
+   "case": "s0685.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/learn/serving-inngest-functions.mdx",
+   "line": 798,
+   "case": "s0686.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/learn/serving-inngest-functions.mdx",
+   "line": 881,
+   "case": "s0690.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/learn/serving-inngest-functions.mdx",
+   "line": 927,
+   "case": "s0692.ts",
+   "errors": [
+    "TS2353: Object literal may only specify known properties, and 'fetch' does not exist in type 'InngestCommHandlerOptions<[req: Request], Response, any>'."
+   ]
+  },
+  {
+   "file": "pages/docs/realtime/guides/server-side-subscriptions.mdx",
+   "line": 76,
+   "case": "s0708.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/realtime/guides/stream-ai-responses.mdx",
+   "line": 144,
+   "case": "s0711.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/realtime/guides/subscription-tokens.mdx",
+   "line": 36,
+   "case": "s0715.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/realtime/guides/subscription-tokens.mdx",
+   "line": 71,
+   "case": "s0716.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/realtime/guides/subscription-tokens.mdx",
+   "line": 145,
+   "case": "s0718.ts",
+   "errors": [
+    "TS2347: Untyped function calls may not accept type arguments."
+   ]
+  },
+  {
+   "file": "pages/docs/realtime/guides/subscription-tokens.mdx",
+   "line": 162,
+   "case": "s0719.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/realtime/guides/subscription-tokens.mdx",
+   "line": 179,
+   "case": "s0720.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/realtime/quick-start.mdx",
+   "line": 98,
+   "case": "s0726.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/realtime/quick-start.mdx",
+   "line": 114,
+   "case": "s0727.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/durable-endpoints.mdx",
+   "line": 114,
+   "case": "s0741.ts",
+   "errors": [
+    "TS2304: Cannot find name 'step'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/durable-endpoints.mdx",
+   "line": 183,
+   "case": "s0745.ts",
+   "errors": [
+    "TS2304: Cannot find name 'step'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/durable-endpoints.mdx",
+   "line": 228,
+   "case": "s0747.ts",
+   "errors": [
+    "TS2304: Cannot find name 'step'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/durable-endpoints.mdx",
+   "line": 383,
+   "case": "s0752.ts",
+   "errors": [
+    "TS2304: Cannot find name 'step'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/extended-traces.mdx",
+   "line": 79,
+   "case": "s0758.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/extended-traces.mdx",
+   "line": 138,
+   "case": "s0761.ts",
+   "errors": [
+    "TS2395: Individual declarations in merged declaration 'inngest' must be all exported or all local.",
+    "TS2395: Individual declarations in merged declaration 'inngest' must be all exported or all local.",
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/cancel-on.mdx",
+   "line": 13,
+   "case": "s0763.ts",
+   "errors": [
+    "TS2554: Expected 2 arguments, but got 1."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/cancel-on.mdx",
+   "line": 43,
+   "case": "s0764.ts",
+   "errors": [
+    "TS2554: Expected 2 arguments, but got 1."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/cancel-on.mdx",
+   "line": 128,
+   "case": "s0765.ts",
+   "errors": [
+    "TS2554: Expected 2 arguments, but got 1."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/cancel-on.mdx",
+   "line": 150,
+   "case": "s0766.ts",
+   "errors": [
+    "TS2554: Expected 2 arguments, but got 1."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/handling-failures.mdx",
+   "line": 79,
+   "case": "s0798.ts",
+   "errors": [
+    "TS2339: Property 'storeId' does not exist on type 'EventPayload<any>'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/rate-limit.mdx",
+   "line": 105,
+   "case": "s0807.ts",
+   "errors": [
+    "TS2339: Property 'user' does not exist on type 'ReceivedEvent<\"inngest/function.invoked\", BasicDataAny> | ReceivedEvent<\"service/check.failed\", BasicDataAny>'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/references.mdx",
+   "line": 11,
+   "case": "s0808.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'computePi'.",
+    "TS2395: Individual declarations in merged declaration 'computePi' must be all exported or all local.",
+    "TS2395: Individual declarations in merged declaration 'computePi' must be all exported or all local."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/step-subscribe.mdx",
+   "line": 70,
+   "case": "s0840.ts",
+   "errors": [
+    "TS2749: 'InboxMessage' refers to a value, but is being used as a type here. Did you mean 'typeof InboxMessage'?"
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/triggers.mdx",
+   "line": 360,
+   "case": "s0860.ts",
+   "errors": [
+    "TS2353: Object literal may only specify known properties, and 'schema' does not exist in type 'StandardSchemaV1<Record<string, unknown>, Record<string, unknown>>'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/triggers.mdx",
+   "line": 398,
+   "case": "s0861.ts",
+   "errors": [
+    "TS2353: Object literal may only specify known properties, and 'schema' does not exist in type 'StandardSchemaV1<Record<string, unknown>, Record<string, unknown>>'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/functions/triggers.mdx",
+   "line": 493,
+   "case": "s0865.ts",
+   "errors": [
+    "TS2353: Object literal may only specify known properties, and 'schema' does not exist in type 'StandardSchemaV1<Record<string, unknown>, Record<string, unknown>>'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/logging.mdx",
+   "line": 11,
+   "case": "s0867.ts",
+   "errors": [
+    "TS2304: Cannot find name 'logger'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/logging.mdx",
+   "line": 88,
+   "case": "s0872.ts",
+   "errors": [
+    "TS2304: Cannot find name 'logger'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/logging.mdx",
+   "line": 95,
+   "case": "s0873.ts",
+   "errors": [
+    "TS2304: Cannot find name 'logger'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/middleware/examples.mdx",
+   "line": 40,
+   "case": "s0885.ts",
+   "errors": [
+    "TS2339: Property 'prisma' does not exist on type 'ContextWithTriggers<{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }, [...], Omit<...> & { ...; }>'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/middleware/examples.mdx",
+   "line": 84,
+   "case": "s0887.ts",
+   "errors": [
+    "TS2339: Property 'functionInfo' does not exist on type '{ readonly ctx: { readonly defer: DeferFn; readonly event: { readonly name: string; readonly ts?: number | undefined; readonly id?: string | undefined; readonly data?: any; readonly v?: string | undefined; readonly meta?: { ...; } | undefined; }; ... 8 more ...; readonly maxAttempts?: number | undefined; }; readonly...'.",
+    "TS2339: Property 'functionInfo' does not exist on type '{ readonly ctx: { readonly defer: DeferFn; readonly event: { readonly name: string; readonly ts?: number | undefined; readonly id?: string | undefined; readonly data?: any; readonly v?: string | undefined; readonly meta?: { ...; } | undefined; }; ... 8 more ...; readonly maxAttempts?: number | undefined; }; readonly...'.",
+    "TS2339: Property 'functionInfo' does not exist on type '{ readonly ctx: { readonly defer: DeferFn; readonly event: { readonly name: string; readonly ts?: number | undefined; readonly id?: string | undefined; readonly data?: any; readonly v?: string | undefined; readonly meta?: { ...; } | undefined; }; ... 8 more ...; readonly maxAttempts?: number | undefined; }; readonly...'.",
+    "TS2339: Property 'functionInfo' does not exist on type '{ readonly ctx: { readonly defer: DeferFn; readonly event: { readonly name: string; readonly ts?: number | undefined; readonly id?: string | undefined; readonly data?: any; readonly v?: string | undefined; readonly meta?: { ...; } | undefined; }; ... 8 more ...; readonly maxAttempts?: number | undefined; }; readonly...'.",
+    "TS2339: Property 'functionInfo' does not exist on type '{ readonly ctx: { readonly defer: DeferFn; readonly event: { readonly name: string; readonly ts?: number | undefined; readonly id?: string | undefined; readonly data?: any; readonly v?: string | undefined; readonly meta?: { ...; } | undefined; }; ... 8 more ...; readonly maxAttempts?: number | undefined; }; readonly...'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/middleware/lifecycle.mdx",
+   "line": 210,
+   "case": "s0893.ts",
+   "errors": [
+    "TS2503: Cannot find namespace 'Middleware'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/middleware/lifecycle.mdx",
+   "line": 417,
+   "case": "s0894.ts",
+   "errors": [
+    "TS2749: 'Jsonify' refers to a value, but is being used as a type here. Did you mean 'typeof Jsonify'?"
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/middleware/lifecycle.mdx",
+   "line": 424,
+   "case": "s0895.ts",
+   "errors": [
+    "TS2749: 'Jsonify' refers to a value, but is being used as a type here. Did you mean 'typeof Jsonify'?"
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/middleware/lifecycle.mdx",
+   "line": 450,
+   "case": "s0896.ts",
+   "errors": [
+    "TS2749: 'Jsonify' refers to a value, but is being used as a type here. Did you mean 'typeof Jsonify'?"
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/middleware/lifecycle.mdx",
+   "line": 469,
+   "case": "s0897.ts",
+   "errors": [
+    "TS2749: 'Jsonify' refers to a value, but is being used as a type here. Did you mean 'typeof Jsonify'?"
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/middleware/lifecycle.mdx",
+   "line": 492,
+   "case": "s0898.ts",
+   "errors": [
+    "TS2503: Cannot find namespace 'Middleware'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/middleware/serialization.mdx",
+   "line": 38,
+   "case": "s0899.ts",
+   "errors": [
+    "TS2322: Type '{ data: unknown; name: string; ts?: number | undefined; id?: string | undefined; v?: string | undefined; meta?: EventMeta | undefined; }[]' is not assignable to type '[{ name: string; ts?: number | undefined; id?: string | undefined; data?: any; v?: string | undefined; meta?: EventMeta | undefined; }, ...{ name: string; ts?: number | undefined; id?: string | undefined; data?: any; v?: string | undefined; meta?: EventMeta | undefined; }[]]'.",
+    "TS2322: Type 'Record<string, unknown>' is not assignable to type 'undefined'."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/realtime/channels.mdx",
+   "line": 178,
+   "case": "s0913.ts",
+   "errors": [
+    "TS2347: Untyped function calls may not accept type arguments."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/realtime/channels.mdx",
+   "line": 212,
+   "case": "s0915.ts",
+   "errors": [
+    "TS2347: Untyped function calls may not accept type arguments."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/realtime/use-realtime.mdx",
+   "line": 334,
+   "case": "s0939.ts",
+   "errors": [
+    "TS2347: Untyped function calls may not accept type arguments."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/testing/index.mdx",
+   "line": 55,
+   "case": "s0942.ts",
+   "errors": [
+    "TS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/testing/index.mdx",
+   "line": 68,
+   "case": "s0943.ts",
+   "errors": [
+    "TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/testing/index.mdx",
+   "line": 81,
+   "case": "s0944.ts",
+   "errors": [
+    "TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/typescript/v4/testing/index.mdx",
+   "line": 101,
+   "case": "s0945.ts",
+   "errors": [
+    "TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/workflow-kit/actions.mdx",
+   "line": 17,
+   "case": "s0959.ts",
+   "errors": [
+    "TS2709: Cannot use namespace 'PublicEngineAction' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/workflow-kit/actions.mdx",
+   "line": 31,
+   "case": "s0960.ts",
+   "errors": [
+    "TS2709: Cannot use namespace 'EngineAction' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/reference/workflow-kit/actions.mdx",
+   "line": 102,
+   "case": "s0961.ts",
+   "errors": [
+    "TS2709: Cannot use namespace 'EngineAction' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/sandboxes/features/exit-codes.mdx",
+   "line": 72,
+   "case": "s0981.ts",
+   "errors": [
+    "TS2339: Property 'sandbox' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'."
+   ]
+  },
+  {
+   "file": "pages/docs/sandboxes/features/run-code.mdx",
+   "line": 163,
+   "case": "s0996.ts",
+   "errors": [
+    "TS2749: 'JSONValue' refers to a value, but is being used as a type here. Did you mean 'typeof JSONValue'?",
+    "TS2749: 'SandboxImage' refers to a value, but is being used as a type here. Did you mean 'typeof SandboxImage'?",
+    "TS2749: 'SandboxDuration' refers to a value, but is being used as a type here. Did you mean 'typeof SandboxDuration'?",
+    "TS2749: 'StandardSchemaV1' refers to a value, but is being used as a type here. Did you mean 'typeof StandardSchemaV1'?",
+    "TS2749: 'StandardSchemaV1' refers to a value, but is being used as a type here. Did you mean 'typeof StandardSchemaV1'?",
+    "TS2749: 'SandboxTools' refers to a value, but is being used as a type here. Did you mean 'typeof SandboxTools'?",
+    "TS2749: 'SandboxToolOptions' refers to a value, but is being used as a type here. Did you mean 'typeof SandboxToolOptions'?"
+   ]
+  },
+  {
+   "file": "pages/docs/sandboxes/features/sandbox-functions.mdx",
+   "line": 17,
+   "case": "s0999.ts",
+   "errors": [
+    "TS2339: Property 'sandbox' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'."
+   ]
+  },
+  {
+   "file": "pages/docs/sandboxes/quick-start.mdx",
+   "line": 64,
+   "case": "s1024.ts",
+   "errors": [
+    "TS2339: Property 'sandbox' does not exist on type '{ \"~inboxOpen\": (idOrOptions: StepOptionsOrId, opts: { sources: { event: string; if?: string | undefined; }[]; track?: ((op: { id: string; }) => void) | undefined; }) => Promise<unknown>; ... 13 more ...; fetch: StepFetch; }'."
+   ]
+  },
+  {
+   "file": "pages/docs/typescript.mdx",
+   "line": 67,
+   "case": "s1039.ts",
+   "errors": [
+    "TS2709: Cannot use namespace 'NextApiRequest' as a type.",
+    "TS2709: Cannot use namespace 'NextApiResponse' as a type."
+   ]
+  },
+  {
+   "file": "pages/docs/typescript.mdx",
+   "line": 154,
+   "case": "s1042.ts",
+   "errors": [
+    "TS2305: Module '\"inngest\"' has no exported member 'GetEvents'.",
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'."
+   ]
+  },
+  {
+   "file": "pages/docs/typescript.mdx",
+   "line": 167,
+   "case": "s1043.ts",
+   "errors": [
+    "TS2749: 'GetEvents' refers to a value, but is being used as a type here. Did you mean 'typeof GetEvents'?"
+   ]
+  },
+  {
+   "file": "pages/docs/typescript.mdx",
+   "line": 177,
+   "case": "s1044.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'.",
+    "TS2314: Generic type 'GetFunctionInput' requires 1 type argument(s)."
+   ]
+  },
+  {
+   "file": "pages/docs/typescript.mdx",
+   "line": 191,
+   "case": "s1045.ts",
+   "errors": [
+    "TS2440: Import declaration conflicts with local declaration of 'inngest'.",
+    "TS2314: Generic type 'GetStepTools' requires 1 type argument(s)."
+   ]
+  }
+ ]
+}

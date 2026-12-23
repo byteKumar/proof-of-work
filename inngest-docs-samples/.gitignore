@@ -1,0 +1,7 @@
+check/website/
+check/website-fixed/
+tests/ts/node_modules/
+tests/ts/cases/
+tests/py/cases/
+__pycache__/
+.venv/
