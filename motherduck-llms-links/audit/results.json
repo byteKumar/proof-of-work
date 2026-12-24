@@ -1,0 +1,444 @@
+{
+ "bundles": 51,
+ "links": 5223,
+ "linksToMotherDuckPages": 3741,
+ "dead": 3023,
+ "ok": 718,
+ "external": 900,
+ "assetsNotChecked": 259,
+ "anchors": 323,
+ "deadByKind": {
+  "root-no-docs": 2636,
+  "relative": 139,
+  "relative+mdfile": 138,
+  "root-no-docs+mdfile": 110
+ },
+ "distinctDeadUrls": 550,
+ "docPagesWithADeadLink": 335,
+ "docPagesInBundles": 436,
+ "sourceLines": 442,
+ "sourceLinesNotInSitemap": 49,
+ "examples": {
+  "root-no-docs": {
+   "bundle": "https://motherduck.com/docs/about-motherduck/billing/llms-full.txt",
+   "source": "https://motherduck.com/docs/about-motherduck/billing/pricing",
+   "link": "/about-motherduck/cloud-regions/",
+   "resolvesTo": "https://motherduck.com/about-motherduck/cloud-regions/"
+  },
+  "relative": {
+   "bundle": "https://motherduck.com/docs/about-motherduck/billing/llms-full.txt",
+   "source": "https://motherduck.com/docs/about-motherduck/billing/pricing",
+   "link": "../../../sql-reference/rest-api/motherduck-rest-api",
+   "resolvesTo": "https://motherduck.com/sql-reference/rest-api/motherduck-rest-api"
+  },
+  "relative+mdfile": {
+   "bundle": "https://motherduck.com/docs/getting-started/e2e-tutorial/llms-full.txt",
+   "source": "https://motherduck.com/docs/getting-started/e2e-tutorial/part-1",
+   "link": "../interfaces/motherduck-quick-tour.md#instant-sql-write-sql-with-real-time-feedback",
+   "resolvesTo": "https://motherduck.com/docs/getting-started/interfaces/motherduck-quick-tour.md#instant-sql-write-sql-with-real-time-feedback"
+  },
+  "root-no-docs+mdfile": {
+   "bundle": "https://motherduck.com/docs/getting-started/e2e-tutorial/llms-full.txt",
+   "source": "https://motherduck.com/docs/getting-started/e2e-tutorial/part-1",
+   "link": "/key-tasks/sharing-data/sharing-data.mdx",
+   "resolvesTo": "https://motherduck.com/key-tasks/sharing-data/sharing-data.mdx"
+  }
+ },
+ "sourceExamples": [
+  {
+   "bundle": "https://motherduck.com/docs/about-motherduck/billing/llms-full.txt",
+   "source": "https://motherduck.com/docs/about-motherduck/billing/billing"
+  },
+  {
+   "bundle": "https://motherduck.com/docs/about-motherduck/llms-full.txt",
+   "source": "https://motherduck.com/docs/about-motherduck/about-motherduck"
+  },
+  {
+   "bundle": "https://motherduck.com/docs/about-motherduck/subprocessors/llms-full.txt",
+   "source": "https://motherduck.com/docs/about-motherduck/subprocessors/subprocessors"
+  },
+  {
+   "bundle": "https://motherduck.com/docs/concepts/llms-full.txt",
+   "source": "https://motherduck.com/docs/concepts/concepts"
+  },
+  {
+   "bundle": "https://motherduck.com/docs/getting-started/e2e-tutorial/llms-full.txt",
+   "source": "https://motherduck.com/docs/getting-started/e2e-tutorial/e2e-tutorial"
+  },
+  {
+   "bundle": "https://motherduck.com/docs/getting-started/interfaces/llms-full.txt",
+   "source": "https://motherduck.com/docs/getting-started/interfaces/interfaces"
+  },
+  {
+   "bundle": "https://motherduck.com/docs/getting-started/interfaces/llms-full.txt",
+   "source": "https://motherduck.com/docs/getting-started/interfaces/client-apis/index"
+  },
+  {
+   "bundle": "https://motherduck.com/docs/getting-started/interfaces/llms-full.txt",
+   "source": "https://motherduck.com/docs/getting-started/interfaces/client-apis/python/index"
+  },
+  {
+   "bundle": "https://motherduck.com/docs/getting-started/interfaces/llms-full.txt",
+   "source": "https://motherduck.com/docs/getting-started/interfaces/motherduck-cli/index"
+  },
+  {
+   "bundle": "https://motherduck.com/docs/getting-started/llms-full.txt",
+   "source": "https://motherduck.com/docs/getting-started/getting-started"
+  }
+ ],
+ "perBundle": {
+  "https://motherduck.com/docs/about-motherduck/billing/llms-full.txt": {
+   "external": 15,
+   "links": 195,
+   "dead": 145,
+   "anchor": 13,
+   "ok": 18,
+   "asset": 4
+  },
+  "https://motherduck.com/docs/about-motherduck/llms-full.txt": {
+   "ok": 48,
+   "links": 503,
+   "external": 136,
+   "dead": 309,
+   "asset": 10
+  },
+  "https://motherduck.com/docs/about-motherduck/subprocessors/llms-full.txt": {
+   "dead": 2,
+   "links": 2
+  },
+  "https://motherduck.com/docs/concepts/compute/llms-full.txt": {
+   "dead": 101,
+   "links": 123,
+   "external": 15,
+   "anchor": 5,
+   "ok": 2
+  },
+  "https://motherduck.com/docs/concepts/database-and-storage/llms-full.txt": {
+   "dead": 76,
+   "links": 98,
+   "ok": 3,
+   "external": 10,
+   "anchor": 8,
+   "asset": 1
+  },
+  "https://motherduck.com/docs/concepts/extensions/llms-full.txt": {
+   "external": 2,
+   "links": 3,
+   "dead": 1
+  },
+  "https://motherduck.com/docs/concepts/llms-full.txt": {
+   "ok": 33,
+   "links": 44,
+   "dead": 9,
+   "asset": 1,
+   "external": 1
+  },
+  "https://motherduck.com/docs/concepts/security-and-access/llms-full.txt": {
+   "anchor": 4,
+   "links": 76,
+   "dead": 64,
+   "external": 8
+  },
+  "https://motherduck.com/docs/getting-started/e2e-tutorial/llms-full.txt": {
+   "dead": 33,
+   "links": 48,
+   "external": 4,
+   "asset": 6,
+   "ok": 5
+  },
+  "https://motherduck.com/docs/getting-started/interfaces/llms-full.txt": {
+   "ok": 20,
+   "links": 187,
+   "dead": 114,
+   "external": 20,
+   "asset": 16,
+   "anchor": 17
+  },
+  "https://motherduck.com/docs/getting-started/llms-full.txt": {
+   "ok": 13,
+   "links": 137,
+   "external": 26,
+   "asset": 6,
+   "dead": 88,
+   "anchor": 4
+  },
+  "https://motherduck.com/docs/getting-started/sample-data-queries/llms-full.txt": {
+   "dead": 32,
+   "links": 47,
+   "external": 14,
+   "anchor": 1
+  },
+  "https://motherduck.com/docs/integrations/bi-tools/llms-full.txt": {
+   "ok": 39,
+   "links": 354,
+   "external": 118,
+   "dead": 84,
+   "asset": 89,
+   "anchor": 24
+  },
+  "https://motherduck.com/docs/integrations/cloud-storage/llms-full.txt": {
+   "dead": 37,
+   "links": 99,
+   "asset": 25,
+   "external": 21,
+   "anchor": 8,
+   "ok": 8
+  },
+  "https://motherduck.com/docs/integrations/data-quality/llms-full.txt": {
+   "ok": 4,
+   "links": 16,
+   "external": 4,
+   "dead": 8
+  },
+  "https://motherduck.com/docs/integrations/data-science-ai/llms-full.txt": {
+   "asset": 5,
+   "links": 61,
+   "external": 18,
+   "ok": 9,
+   "dead": 29
+  },
+  "https://motherduck.com/docs/integrations/databases/llms-full.txt": {
+   "dead": 155,
+   "links": 207,
+   "external": 35,
+   "ok": 15,
+   "anchor": 2
+  },
+  "https://motherduck.com/docs/integrations/dev-tools/llms-full.txt": {
+   "dead": 19,
+   "links": 46,
+   "external": 20,
+   "asset": 1,
+   "ok": 6
+  },
+  "https://motherduck.com/docs/integrations/file-formats/llms-full.txt": {
+   "external": 42,
+   "links": 145,
+   "anchor": 38,
+   "dead": 56,
+   "ok": 9
+  },
+  "https://motherduck.com/docs/integrations/ingestion/llms-full.txt": {
+   "external": 76,
+   "links": 216,
+   "dead": 107,
+   "anchor": 1,
+   "ok": 24,
+   "asset": 8
+  },
+  "https://motherduck.com/docs/integrations/language-apis-and-drivers/llms-full.txt": {
+   "ok": 10,
+   "links": 60,
+   "external": 24,
+   "dead": 25,
+   "asset": 1
+  },
+  "https://motherduck.com/docs/integrations/llms-full.txt": {
+   "ok": 30,
+   "links": 39,
+   "dead": 8,
+   "external": 1
+  },
+  "https://motherduck.com/docs/integrations/orchestration/llms-full.txt": {
+   "external": 10,
+   "links": 38,
+   "dead": 18,
+   "asset": 1,
+   "ok": 9
+  },
+  "https://motherduck.com/docs/integrations/reverse-etl/llms-full.txt": {
+   "dead": 8,
+   "links": 17,
+   "external": 5,
+   "asset": 1,
+   "ok": 3
+  },
+  "https://motherduck.com/docs/integrations/serverless-compute/llms-full.txt": {
+   "dead": 3,
+   "links": 6,
+   "external": 2,
+   "ok": 1
+  },
+  "https://motherduck.com/docs/integrations/sql-ides/llms-full.txt": {
+   "dead": 4,
+   "links": 14,
+   "asset": 2,
+   "external": 5,
+   "ok": 3
+  },
+  "https://motherduck.com/docs/integrations/transformation/llms-full.txt": {
+   "external": 17,
+   "links": 57,
+   "dead": 34,
+   "asset": 2,
+   "ok": 4
+  },
+  "https://motherduck.com/docs/integrations/web-development/llms-full.txt": {
+   "external": 12,
+   "links": 28,
+   "dead": 7,
+   "asset": 4,
+   "ok": 4,
+   "anchor": 1
+  },
+  "https://motherduck.com/docs/key-tasks/ai-and-motherduck/llms-full.txt": {
+   "ok": 8,
+   "links": 66,
+   "external": 7,
+   "dead": 51
+  },
+  "https://motherduck.com/docs/key-tasks/authenticating-and-connecting-to-motherduck/llms-full.txt": {
+   "ok": 20,
+   "links": 61,
+   "dead": 20,
+   "asset": 4,
+   "anchor": 10,
+   "external": 7
+  },
+  "https://motherduck.com/docs/key-tasks/cloud-storage/llms-full.txt": {
+   "dead": 18,
+   "links": 29,
+   "external": 6,
+   "ok": 4,
+   "anchor": 1
+  },
+  "https://motherduck.com/docs/key-tasks/customer-facing-analytics/llms-full.txt": {
+   "external": 2,
+   "links": 34,
+   "dead": 32
+  },
+  "https://motherduck.com/docs/key-tasks/data-warehousing/llms-full.txt": {
+   "ok": 16,
+   "links": 188,
+   "dead": 139,
+   "anchor": 4,
+   "external": 29
+  },
+  "https://motherduck.com/docs/key-tasks/database-operations/llms-full.txt": {
+   "dead": 24,
+   "links": 42,
+   "anchor": 6,
+   "external": 1,
+   "asset": 5,
+   "ok": 6
+  },
+  "https://motherduck.com/docs/key-tasks/dives/llms-full.txt": {
+   "external": 24,
+   "links": 216,
+   "dead": 148,
+   "ok": 2,
+   "asset": 14,
+   "anchor": 28
+  },
+  "https://motherduck.com/docs/key-tasks/flights/llms-full.txt": {
+   "ok": 2,
+   "links": 168,
+   "dead": 125,
+   "asset": 9,
+   "external": 23,
+   "anchor": 9
+  },
+  "https://motherduck.com/docs/key-tasks/guides/llms-full.txt": {
+   "dead": 80,
+   "links": 94,
+   "anchor": 9,
+   "asset": 2,
+   "external": 3
+  },
+  "https://motherduck.com/docs/key-tasks/llms-full.txt": {
+   "ok": 42,
+   "links": 84,
+   "dead": 26,
+   "anchor": 11,
+   "external": 5
+  },
+  "https://motherduck.com/docs/key-tasks/loading-data-into-motherduck/llms-full.txt": {
+   "dead": 48,
+   "links": 76,
+   "external": 13,
+   "anchor": 1,
+   "asset": 5,
+   "ok": 9
+  },
+  "https://motherduck.com/docs/key-tasks/managing-organizations/llms-full.txt": {
+   "ok": 28,
+   "links": 53,
+   "asset": 5,
+   "external": 6,
+   "dead": 8,
+   "anchor": 6
+  },
+  "https://motherduck.com/docs/key-tasks/service-accounts-guide/llms-full.txt": {
+   "asset": 7,
+   "links": 68,
+   "dead": 56,
+   "anchor": 2,
+   "ok": 3
+  },
+  "https://motherduck.com/docs/key-tasks/sharing-data/llms-full.txt": {
+   "dead": 97,
+   "links": 155,
+   "asset": 12,
+   "ok": 9,
+   "anchor": 37
+  },
+  "https://motherduck.com/docs/llms-full.txt": {
+   "external": 25,
+   "links": 211,
+   "asset": 8,
+   "dead": 126,
+   "anchor": 12,
+   "ok": 40
+  },
+  "https://motherduck.com/docs/llms.txt": {
+   "ok": 17,
+   "links": 17
+  },
+  "https://motherduck.com/docs/sql-reference/duckdb-sql-reference/llms-full.txt": {
+   "ok": 37,
+   "links": 88,
+   "external": 38,
+   "dead": 12,
+   "anchor": 1
+  },
+  "https://motherduck.com/docs/sql-reference/llms-full.txt": {
+   "ok": 20,
+   "links": 82,
+   "anchor": 11,
+   "dead": 29,
+   "external": 22
+  },
+  "https://motherduck.com/docs/sql-reference/mcp/llms-full.txt": {
+   "ok": 20,
+   "links": 303,
+   "anchor": 2,
+   "external": 6,
+   "dead": 275
+  },
+  "https://motherduck.com/docs/sql-reference/motherduck-cli/llms-full.txt": {
+   "dead": 67,
+   "links": 114,
+   "anchor": 46,
+   "external": 1
+  },
+  "https://motherduck.com/docs/sql-reference/motherduck-sql-reference/llms-full.txt": {
+   "ok": 67,
+   "links": 104,
+   "external": 6,
+   "dead": 31
+  },
+  "https://motherduck.com/docs/sql-reference/rest-api/llms-full.txt": {
+   "dead": 2,
+   "links": 16,
+   "ok": 14
+  },
+  "https://motherduck.com/docs/troubleshooting/llms-full.txt": {
+   "dead": 33,
+   "links": 88,
+   "asset": 5,
+   "anchor": 1,
+   "external": 15,
+   "ok": 34
+  }
+ }
+}

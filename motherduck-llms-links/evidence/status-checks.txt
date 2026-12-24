@@ -1,0 +1,13 @@
+Spot checks of where bundle links lead (plain GET, logged out, Dec 24 2026, ~16:48-16:53 UTC)
+
+Link as written                                  In bundle                                                         Resolves to                                                                   Status
+/sql-reference/motherduck-sql-reference/create-share/   docs/key-tasks/sharing-data/llms-full.txt (and others)   https://motherduck.com/sql-reference/motherduck-sql-reference/create-share/   404
+/key-tasks/dives/                                 docs/getting-started/sample-data-queries/llms-full.txt   https://motherduck.com/key-tasks/dives/                                       404 (screenshot: key-tasks-dives-404.png)
+/integrations/cloud-storage/azure-blob-storage.mdx      several bundles                                     https://motherduck.com/integrations/cloud-storage/azure-blob-storage.mdx      404
+./datasets.mdx                                    docs/getting-started/sample-data-queries/llms-full.txt   https://motherduck.com/docs/getting-started/sample-data-queries/datasets.mdx  404
+Source: .../docs/integrations/integrations       docs/integrations/llms-full.txt                         https://motherduck.com/docs/integrations/integrations                         404
+
+The page the link meant:
+https://motherduck.com/docs/sql-reference/motherduck-sql-reference/create-share/   200 (title "CREATE SHARE | MotherDuck Docs")
+
+The HTML docs pages themselves link correctly: create-share/ has full https://motherduck.com/docs/... hrefs.
