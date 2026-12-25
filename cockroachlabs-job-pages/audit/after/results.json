@@ -1,0 +1,179 @@
+{
+ "summary": {
+  "job_pages": 7,
+  "jobs_in_api": 7,
+  "canonical_is_job_list": 0,
+  "canonical_is_own_url": 7,
+  "title_is_generic": 0,
+  "title_names_the_job": 7,
+  "og_url_is_job_list": 0,
+  "og_title_is_generic": 0,
+  "no_jobposting": 1,
+  "valid_jobposting": 6,
+  "noindex_on_page": 0,
+  "distinct_titles": 7,
+  "distinct_canonicals": 7,
+  "job_list_page": {
+   "title": "Careers | Cockroach Labs",
+   "canonical": [
+    "https://www.cockroachlabs.com/careers/jobs/"
+   ]
+  }
+ },
+ "pages": [
+  {
+   "gh_jid": "2578081",
+   "job_title": "Join our Talent Community!",
+   "page_title": "Join our Talent Community! | Cockroach Labs",
+   "canonical": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=2578081"
+   ],
+   "og_url": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=2578081"
+   ],
+   "checks": {
+    "canonical_is_job_list": false,
+    "canonical_is_own_url": true,
+    "title_is_generic": false,
+    "title_names_the_job": true,
+    "og_url_is_job_list": false,
+    "og_title_is_generic": false,
+    "no_jobposting": true,
+    "valid_jobposting": false,
+    "noindex_on_page": false
+   }
+  },
+  {
+   "gh_jid": "8079608",
+   "job_title": "Deal Desk Manager, AMER",
+   "page_title": "Deal Desk Manager, AMER | Cockroach Labs",
+   "canonical": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8079608"
+   ],
+   "og_url": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8079608"
+   ],
+   "checks": {
+    "canonical_is_job_list": false,
+    "canonical_is_own_url": true,
+    "title_is_generic": false,
+    "title_names_the_job": true,
+    "og_url_is_job_list": false,
+    "og_title_is_generic": false,
+    "no_jobposting": false,
+    "valid_jobposting": true,
+    "noindex_on_page": false
+   }
+  },
+  {
+   "gh_jid": "8156737",
+   "job_title": "Sr. Corporate Security Engineer",
+   "page_title": "Sr. Corporate Security Engineer | Cockroach Labs",
+   "canonical": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8156737"
+   ],
+   "og_url": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8156737"
+   ],
+   "checks": {
+    "canonical_is_job_list": false,
+    "canonical_is_own_url": true,
+    "title_is_generic": false,
+    "title_names_the_job": true,
+    "og_url_is_job_list": false,
+    "og_title_is_generic": false,
+    "no_jobposting": false,
+    "valid_jobposting": true,
+    "noindex_on_page": false
+   }
+  },
+  {
+   "gh_jid": "8159674",
+   "job_title": "Staff Product Marketing Manager, Developer Experience",
+   "page_title": "Staff Product Marketing Manager, Developer Experience | Cockroach Labs",
+   "canonical": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8159674"
+   ],
+   "og_url": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8159674"
+   ],
+   "checks": {
+    "canonical_is_job_list": false,
+    "canonical_is_own_url": true,
+    "title_is_generic": false,
+    "title_names_the_job": true,
+    "og_url_is_job_list": false,
+    "og_title_is_generic": false,
+    "no_jobposting": false,
+    "valid_jobposting": true,
+    "noindex_on_page": false
+   }
+  },
+  {
+   "gh_jid": "8328236",
+   "job_title": "Member of Technical Staff (Storage)",
+   "page_title": "Member of Technical Staff (Storage) | Cockroach Labs",
+   "canonical": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8328236"
+   ],
+   "og_url": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8328236"
+   ],
+   "checks": {
+    "canonical_is_job_list": false,
+    "canonical_is_own_url": true,
+    "title_is_generic": false,
+    "title_names_the_job": true,
+    "og_url_is_job_list": false,
+    "og_title_is_generic": false,
+    "no_jobposting": false,
+    "valid_jobposting": true,
+    "noindex_on_page": false
+   }
+  },
+  {
+   "gh_jid": "8331987",
+   "job_title": "Account Executive, UK",
+   "page_title": "Account Executive, UK | Cockroach Labs",
+   "canonical": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8331987"
+   ],
+   "og_url": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8331987"
+   ],
+   "checks": {
+    "canonical_is_job_list": false,
+    "canonical_is_own_url": true,
+    "title_is_generic": false,
+    "title_names_the_job": true,
+    "og_url_is_job_list": false,
+    "og_title_is_generic": false,
+    "no_jobposting": false,
+    "valid_jobposting": true,
+    "noindex_on_page": false
+   }
+  },
+  {
+   "gh_jid": "8444455",
+   "job_title": "Director, Strategic Finance",
+   "page_title": "Director, Strategic Finance | Cockroach Labs",
+   "canonical": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8444455"
+   ],
+   "og_url": [
+    "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8444455"
+   ],
+   "checks": {
+    "canonical_is_job_list": false,
+    "canonical_is_own_url": true,
+    "title_is_generic": false,
+    "title_names_the_job": true,
+    "og_url_is_job_list": false,
+    "og_title_is_generic": false,
+    "no_jobposting": false,
+    "valid_jobposting": true,
+    "noindex_on_page": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+Member of Technical Staff (Storage): https://www.cockroachlabs.com/careers/jobs/?gh_jid=8328236
+
+BEFORE (live page, Dec 25 2026)
+<title>Careers | Cockroach Labs</title>
+<link rel="canonical" href="https://www.cockroachlabs.com/careers/jobs/">
+<meta property="og:title" content="Careers | Cockroach Labs">
+<meta property="og:url" content="https://www.cockroachlabs.com/careers/jobs/">
+<meta name="twitter:title" content="Careers | Cockroach Labs">
+<!-- no JobPosting structured data -->
+
+AFTER (fix/job_meta.mjs)
+<title>Member of Technical Staff (Storage) | Cockroach Labs</title>
+<link rel="canonical" href="https://www.cockroachlabs.com/careers/jobs/?gh_jid=8328236"/>
+<meta property="og:title" content="Member of Technical Staff (Storage) | Cockroach Labs"/>
+<meta property="og:url" content="https://www.cockroachlabs.com/careers/jobs/?gh_jid=8328236"/>
+<meta name="twitter:title" content="Member of Technical Staff (Storage) | Cockroach Labs"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "title": "Member of Technical Staff (Storage)",
+  "description": "<div><div class=\"job-post-container\" style=\"position: relative; background-color: white; padding: 20px; max-width: 1000px; margin: 0 auto; box-shadow: 0px 0px 1 ... (full description, 11388 characters)",
+  "datePosted": "2026-11-10",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Cockroach Labs",
+    "sameAs": "https://www.cockroachlabs.com/"
+  },
+  "identifier": {
+    "@type": "PropertyValue",
+    "name": "Cockroach Labs",
+    "value": "8328236"
+  },
+  "url": "https://www.cockroachlabs.com/careers/jobs/?gh_jid=8328236",
+  "directApply": true,
+  "jobLocation": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Mateo",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Toronto",
+        "addressCountry": "CA"
+      }
+    }
+  ],
+  "jobLocationType": "TELECOMMUTE",
+  "applicantLocationRequirements": {
+    "@type": "Country",
+    "name": "US"
+  }
+}
+</script>
