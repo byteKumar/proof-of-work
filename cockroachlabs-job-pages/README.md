@@ -25,7 +25,7 @@ Full results: [audit/REPORT.md](audit/REPORT.md), [audit/results.json](audit/res
 
 [`fix/job_meta.mjs`](fix/job_meta.mjs) is one function, `fixJobPage(html, url, job)`. On `/careers/jobs/?gh_jid=<id>` only, with that job's record from Greenhouse's public Job Board API, it:
 
-- sets `<title>`, `og:title` and `twitter:title` to "<job title> | Cockroach Labs"
+- sets `<title>`, `og:title` and `twitter:title` to the job title followed by " | Cockroach Labs" (for example "Member of Technical Staff (Storage) | Cockroach Labs")
 - sets the canonical URL and `og:url` to the page's own address, `https://www.cockroachlabs.com/careers/jobs/?gh_jid=<id>`
 - adds one `JobPosting` block before `</head>`: title, the full description, `datePosted` (first published date), Cockroach Labs as `hiringOrganization`, the job id, and the locations parsed from Greenhouse's location text (offices as addresses; "Remote, United States" as `TELECOMMUTE` limited to the US)
 
