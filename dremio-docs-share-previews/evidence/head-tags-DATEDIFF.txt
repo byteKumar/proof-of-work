@@ -1,0 +1,5 @@
+<meta data-rh="true" name="twitter:card" content="summary_large_image">
+<meta data-rh="true" property="og:image" content="https://docs.dremio.com/img/docusaurus-social-card.jpg">
+<meta data-rh="true" name="twitter:image" content="https://docs.dremio.com/img/docusaurus-social-card.jpg">
+<meta name="description" content="Categories: Date/Time" data-rh="true">
+<meta property="og:description" content="Categories: Date/Time" data-rh="true">
