@@ -1,0 +1,6 @@
+{
+  "name": "couchbase-docs-share-tags-tests",
+  "private": true,
+  "description": "Renders docs-ui's head-meta partial with and without the patch",
+  "dependencies": { "handlebars": "~4.7" }
+}

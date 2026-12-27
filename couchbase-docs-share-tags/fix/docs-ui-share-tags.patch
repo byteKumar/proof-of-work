@@ -1,0 +1,38 @@
+diff --git a/src/helpers/og-text.js b/src/helpers/og-text.js
+new file mode 100644
+index 0000000..9b103a4
+--- /dev/null
++++ b/src/helpers/og-text.js
+@@ -0,0 +1,6 @@
++'use strict'
++
++// Text for a meta tag's content attribute: drops HTML tags and escapes double quotes.
++// Entities that Asciidoctor already wrote into the title (&amp;, &#8217;) are kept as they are.
++const TAG_ALL_RX = /<[^>]+>/g
++module.exports = (html) => (html ? String(html).replace(TAG_ALL_RX, '').replace(/"/g, '&quot;') : '')
+diff --git a/src/partials/head-meta.hbs b/src/partials/head-meta.hbs
+index 0af456f..bce6298 100644
+--- a/src/partials/head-meta.hbs
++++ b/src/partials/head-meta.hbs
+@@ -10,6 +10,21 @@
+ {{#with page.description}}
+ <meta name="description" content="{{this}}">
+ {{/with}}
++{{! Open Graph and Twitter card tags, so a link pasted into Slack, Teams, LinkedIn or X shows this page's own title and summary }}
++{{#with page.canonicalUrl}}
++<meta property="og:url" content="{{this}}">
++{{/with}}
++<meta property="og:type" content="{{#if page.component}}article{{else}}website{{/if}}">
++{{#with site.title}}
++<meta property="og:site_name" content="{{this}}">
++{{/with}}
++{{#with (or page.title defaultTitle)}}
++<meta property="og:title" content="{{{og-text this}}}">
++{{/with}}
++{{#with page.description}}
++<meta property="og:description" content="{{this}}">
++{{/with}}
++<meta name="twitter:card" content="summary">
+ {{#with page.keywords}}
+ <meta name="keywords" content="{{this}}">
+ {{/with}}

@@ -1,0 +1,894 @@
+{
+ "pages": 55,
+ "pages_detail": {
+  "app-endpoints__about-access-control.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/about-access-control.html",
+    "description": "Learn about Access Control in App Services, how Users, Roles, and Channels work together, and how to secure your data.",
+    "og": {},
+    "title": "About Access Control | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-endpoints__about-app-endpoints.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/about-app-endpoints.html",
+    "description": "Learn about App Endpoints, how they work, and how to configure them in Couchbase Capella.",
+    "og": {},
+    "title": "About App Endpoints | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-endpoints__access-control-data-validation.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/access-control-data-validation.html",
+    "description": "Access Control and Data Validation is vital to the security of your App Endpoint.",
+    "og": {},
+    "title": "Configure Access Control and Data Validation | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-endpoints__advanced-settings.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/advanced-settings.html",
+    "description": "App Endpoints possess a variety of advanced settings to customize your applications.",
+    "og": {},
+    "title": "Advanced Settings for App Endpoints | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-endpoints__configuring-app-endpoints.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/configuring-app-endpoints.html",
+    "description": "Pause, resume, and delete App Endpoints for maintenance or to lower costs when the service is not required.",
+    "og": {},
+    "title": "Manage App Endpoints Lifecycle | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-endpoints__connect-apps-to-endpoint.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/connect-apps-to-endpoint.html",
+    "description": null,
+    "og": {},
+    "title": "Connect your Apps to an App Endpoint | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "no_meta_description"
+   ]
+  },
+  "app-endpoints__cors-configuration-for-app-services.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/cors-configuration-for-app-services.html",
+    "description": null,
+    "og": {},
+    "title": "Cross-Origin Resource Sharing (CORS) | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "no_meta_description"
+   ]
+  },
+  "app-endpoints__creating-an-app-endpoint.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/creating-an-app-endpoint.html",
+    "description": "Create an App Endpoint to synchronize data between Couchbase Capella and mobile or IoT applications.",
+    "og": {},
+    "title": "Create App Endpoints | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-endpoints__delta-sync.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/delta-sync.html",
+    "description": null,
+    "og": {},
+    "title": "Delta Sync | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "no_meta_description"
+   ]
+  },
+  "app-endpoints__import-filters.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/import-filters.html",
+    "description": null,
+    "og": {},
+    "title": "Import Filters | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "no_meta_description"
+   ]
+  },
+  "app-endpoints__resource-requirements.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/resource-requirements.html",
+    "description": "Understand the minimum and recommended memory requirements for App Endpoints to ensure reliable App Service performance and avoid resource contention.",
+    "og": {},
+    "title": "App Endpoint Resource Requirements | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-endpoints__resync.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/resync.html",
+    "description": null,
+    "og": {},
+    "title": "Resync your App Endpoint | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "no_meta_description"
+   ]
+  },
+  "app-endpoints__xattrs-for-app-services.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-endpoints/xattrs-for-app-services.html",
+    "description": "Use Extended Attributes (XATTRs) to manage access control in App Services.",
+    "og": {},
+    "title": "Extended Attributes (XATTRs) | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-services__accessing-admin-apis.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-services/accessing-admin-apis.html",
+    "description": "In order to maintain a high level of security, the REST APIs used to administer App Services accept public Internet connections only from a set of defined IP addresses.",
+    "og": {},
+    "title": "Grant Admin Access to REST APIs | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-services__creating-an-app-service.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-services/creating-an-app-service.html",
+    "description": "Using the Capella UI, you can create an App Service for your mobile apps to connect to.",
+    "og": {},
+    "title": "Create an App Service | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-services__scaling-a-deployed-app-service.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-services/scaling-a-deployed-app-service.html",
+    "description": "Having deployed an App Service, you may wish to scale it up or down by adjusting its configuration.",
+    "og": {},
+    "title": "Scale a Deployed App Service | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "app-services__turn-on-off.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/app-services/turn-on-off.html",
+    "description": "You can turn your App Services off to save costs. To resume operations, turn it back on.",
+    "og": {},
+    "title": "Turn App Services Off or On | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "billing__billing.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/billing/billing.html",
+    "description": "The cost for App Services is based on the cost of the linked Cluster, and comprises a fixed cost, plus a variable amount based on the data usage.",
+    "og": {},
+    "title": "Billing | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "get-started__configuring-app-services.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/get-started/configuring-app-services.html",
+    "description": "Configure App Services to test out a mobile application with your free tier operational cluster.",
+    "og": {},
+    "title": "Configure Your Free Tier App Services (Mobile sync) | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "index.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/index.html",
+    "description": "App Services is a fully managed application backend that synchronizes data between Capella and your mobile and IoT apps, with low latency, data integrity, and high availability. Pair it with Couchbase Lite to build offline-first apps that keep working without a network connection and sync their changes to Capella when the connection returns.",
+    "og": {},
+    "title": "Welcome to Capella App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "maintenance__upgrading-app-services.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/maintenance/upgrading-app-services.html",
+    "description": "Scheduling for Capella App Services.",
+    "og": {},
+    "title": "Upgrade App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "management-api-guide__management-api-errors.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/management-api-guide/management-api-errors.html",
+    "description": "An explanation of error messages generated by the Capella App Services Management API.",
+    "og": {},
+    "title": "Capella App Services Management API Errors | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "management-api-guide__management-api-intro.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/management-api-guide/management-api-intro.html",
+    "description": "The Capella App Services Management API is a secure REST API that enables you to configure and manage your Capella App Services clusters.",
+    "og": {},
+    "title": "Manage Deployments with the Capella App Services Management API | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "management-api-guide__management-api-log.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/management-api-guide/management-api-log.html",
+    "description": "The Management API Changelog for Capella App Services. The changelog covers all features included in the Management API, which can include other products.",
+    "og": {},
+    "title": "Capella App Services Management API Change Log | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "management-api-guide__management-api-start.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/management-api-guide/management-api-start.html",
+    "description": "To get started with the Capella App Services Management API, you must create an API key. An API key authenticates and authorizes you to access the Capella App Services Management API.",
+    "og": {},
+    "title": "Get Started with the Capella App Services Management API | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "management-api-guide__management-api-use.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/management-api-guide/management-api-use.html",
+    "description": "How to make an API call with the Capella App Services Management API.",
+    "og": {},
+    "title": "Make an API Call with the Capella App Services Management API | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "migrating__migrate-sync-metadata.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/migrating/migrate-sync-metadata.html",
+    "description": null,
+    "og": {},
+    "title": "Sync Metadata Isolation | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "no_meta_description"
+   ]
+  },
+  "migrating__on-prem-to-capella.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/migrating/on-prem-to-capella.html",
+    "description": "Migrate your data, users, and roles from a self-managed Couchbase Server and Sync Gateway deployment to Capella App Services.",
+    "og": {},
+    "title": "Migrate Existing Self-Managed Couchbase Mobile Clusters to App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__alert-integration.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/alert-integration.html",
+    "description": "An alert integration lets Capella send metric-based notifications to a third-party tool.",
+    "og": {},
+    "title": "Alert Integrations for App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__audit-logging.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/audit-logging.html",
+    "description": "Audit logging is the process of recording and storing detailed logs of user and system activity within your application.",
+    "og": {},
+    "title": "Audit Logging | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__configure-log-collector-app-service.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/configure-log-collector-app-service.html",
+    "description": "Enable real-time streaming of operational logs from App Services to a third-party or self-hosted log collector.",
+    "og": {},
+    "title": "Enable Log Streaming | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__configure-log-streaming-app-endpoint.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/configure-log-streaming-app-endpoint.html",
+    "description": "Enhance your App Services log streaming with a granular set of Log Filters and Levels for each App Endpoint.",
+    "og": {},
+    "title": "Configure Log Streaming for an App Endpoint | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__configure-microsoft-integration.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/configure-microsoft-integration.html",
+    "description": "Send Capella metric-based alerts to your Microsoft Teams workspace with an alert integration.",
+    "og": {},
+    "title": "Configure a Microsoft Teams Alert Integration for App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__configure-slack-integration.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/configure-slack-integration.html",
+    "description": "Send Capella metric-based alerts to your Slack workspace with an alert integration.",
+    "og": {},
+    "title": "Configure a Slack Alert Integration for App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__configure-webhook-integration.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/configure-webhook-integration.html",
+    "description": "Send Capella metric-based alerts to incident management third-party tools with an alert integration.",
+    "og": {},
+    "title": "Configure a Webhook Alert Integration for App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__log-streaming.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/log-streaming.html",
+    "description": "Log Streaming provides a mechanism for real-time streaming of App Services operational logs to third-party observability platforms or self-hosted HTTP logs collectors.",
+    "og": {},
+    "title": "Log Streaming | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__manage-audit-logs.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/manage-audit-logs.html",
+    "description": "How to configure and manage audit logging for App Services and App Endpoints.",
+    "og": {},
+    "title": "Manage Audit Logs | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__manage-log-streaming.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/manage-log-streaming.html",
+    "description": "You can configure and manage log streaming for App Services using the Couchbase Capella Management API.",
+    "og": {},
+    "title": "Manage Log Streaming with the Management API | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__metrics-api.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/metrics-api.html",
+    "description": "App Services can be monitored by extracting metrics data using the App Services REST API.",
+    "og": {},
+    "title": "Use the App Services Metrics REST API | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__microsoft-reference.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/microsoft-reference.html",
+    "description": "Learn more about the JSON payload structure used in Capella Microsoft Teams alert integrations.",
+    "og": {},
+    "title": "Microsoft Teams JSON Payload for App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__monitoring-in-ui.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/monitoring-in-ui.html",
+    "description": "App Services and Endpoints can be monitored through the Capella UI.",
+    "og": {},
+    "title": "Monitor through the UI | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__slack-reference.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/slack-reference.html",
+    "description": "Learn more about the JSON payload structure used in Capella Slack alert integrations.",
+    "og": {},
+    "title": "Slack JSON Payload for App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "monitoring__webhook-reference.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/monitoring/webhook-reference.html",
+    "description": "Learn more about the JSON payload structure used in Webhook alert integrations.",
+    "og": {},
+    "title": "Webhook JSON Payload for App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "private-endpoints__app-services-private-endpoints-aws-api.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/private-endpoints/app-services-private-endpoints-aws-api.html",
+    "description": "Configure and manage AWS private endpoints for App Services using the Capella Operational Management API.",
+    "og": {},
+    "title": "Manage AWS Private Endpoints Using the Management API | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "private-endpoints__app-services-private-endpoints-aws-ui.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/private-endpoints/app-services-private-endpoints-aws-ui.html",
+    "description": "Configure and manage AWS private endpoints for App Services using the Capella UI.",
+    "og": {},
+    "title": "Manage AWS Private Endpoints Using the Capella UI | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "private-endpoints__app-services-private-endpoints.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/private-endpoints/app-services-private-endpoints.html",
+    "description": "Private endpoints for App Services let applications in your cloud provider's private network connect to App Services without sending data across the public Internet.",
+    "og": {},
+    "title": "Private Endpoints for App Services | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "references__rest-api-introduction.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/references/rest-api-introduction.html",
+    "description": "App Services can be accessed through a secure REST API.",
+    "og": {},
+    "title": "Manage App Services with the App Services API | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "references__rest_api_admin.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/references/rest_api_admin.html",
+    "description": null,
+    "og": {},
+    "title": "Capella App Services Admin API Reference | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "no_meta_description"
+   ]
+  },
+  "references__rest_api_metric.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/references/rest_api_metric.html",
+    "description": null,
+    "og": {},
+    "title": "Capella App Services Metrics API Reference | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "no_meta_description"
+   ]
+  },
+  "references__rest_api_public.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/references/rest_api_public.html",
+    "description": null,
+    "og": {},
+    "title": "Capella App Services Public API Reference | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "no_meta_description"
+   ]
+  },
+  "release-notes__release-notes.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/release-notes/release-notes.html",
+    "description": "Release notes for Capella App Services, including new features, enhancements, and updates.",
+    "og": {},
+    "title": "Capella App Services Release Notes | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "security__channels.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/security/channels.html",
+    "description": "Channels and their part in data routing and access control for secure cloud-to-edge enterprise data synchronization.",
+    "og": {},
+    "title": "Add Security with Channels | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "security__create-app-role.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/security/create-app-role.html",
+    "description": null,
+    "og": {},
+    "title": "Create App Roles | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "no_meta_description"
+   ]
+  },
+  "security__create-user.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/security/create-user.html",
+    "description": "Creating and editing App Users for a synchronized application using the Capella UI",
+    "og": {},
+    "title": "Create App Users | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  },
+  "security__set-up-authentication-provider.html": {
+   "facts": {
+    "canonical": "https://docs.couchbase.com/app-services/security/set-up-authentication-provider.html",
+    "description": "Capella supports a number of authentication providers, which can be configured from the Capella UI.",
+    "og": {},
+    "title": "Set Up an Authentication Provider | Couchbase Docs",
+    "twitter": {}
+   },
+   "problems": [
+    "no_og_tags",
+    "no_twitter_card",
+    "no_og_title",
+    "og_url_not_canonical",
+    "og_description_differs"
+   ]
+  }
+ },
+ "totals": {
+  "no_meta_description": 10,
+  "no_og_tags": 55,
+  "no_og_title": 55,
+  "no_twitter_card": 55,
+  "og_description_differs": 45,
+  "og_title_wrong": 0,
+  "og_url_not_canonical": 55
+ }
+}

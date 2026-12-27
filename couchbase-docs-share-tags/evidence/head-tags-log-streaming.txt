@@ -1,0 +1,25 @@
+Head tags of https://docs.couchbase.com/app-services/monitoring/log-streaming.html (saved Dec 27 2026).
+Every <title>, <meta> and canonical <link> in <head>, in page order (the CSP and charset tags left out for length).
+There is no og: or twitter: tag.
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Log Streaming | Couchbase Docs</title>
+<link rel="canonical" href="https://docs.couchbase.com/app-services/monitoring/log-streaming.html">
+<meta name="description" content="Log Streaming provides a mechanism for real-time streaming of App Services operational logs to third-party observability platforms or self-hosted HTTP logs collectors.">
+<meta name="dcterms.subject" content="app-services">
+<meta name="dcterms.identifier" content="">
+<meta name="page-url" content="/app-services/monitoring/log-streaming.html">
+<meta name="hide-uncategorized-search" content="">
+<meta name="docsearch:component" content="app-services">
+<meta name="docsearch:component_title" content="Capella App Services">
+<meta name="docsearch:cversion" content="">
+<meta name="docsearch:component_version" content="app-services@">
+<meta name="docsearch:module" content="">
+<meta name="docsearch:breadcrumbs" content="Capella App Services  / Monitor App Services / Log Streaming">
+<meta name="docsearch:topic_type" content="">
+<meta name="docsearch:version_rank" content="1">
+<meta name="docsearch:status" content="">
+<meta name="docsearch:edition" content="">
+<meta name="docsearch:page_rank" content="55">
+<meta name="docsearch:nav_group" content="Mobile / Edge / App Services">
+<meta name="generator" content="Antora 3.2.0">
