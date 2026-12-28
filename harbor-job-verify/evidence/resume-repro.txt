@@ -1,0 +1,15 @@
+== Case A: a notes/ folder inside the job directory
+Job: $WORK/A
+Trials: 4 loaded of 5 directories, 4 finished, 2 with an exception
+  ERROR   RESUME_WOULD_DELETE          notes: directory has no result.json; harbor job resume deletes it with everything inside
+PROBLEMS FOUND: 1 error(s), 0 warning(s)
+harbor job resume exit: 0
+notes/ after resume: gone
+
+== Case B: a trial with result.json but no config.json
+Job: $WORK/B
+Trials: 4 loaded of 4 directories, 4 finished, 2 with an exception
+  ERROR   TRIAL_CONFIG_MISSING         hello-world__2by48yC/config.json: result.json exists but config.json does not; harbor job resume stops with FileNotFoundError
+PROBLEMS FOUND: 1 error(s), 0 warning(s)
+harbor job resume exit: 1
+FileNotFoundError: [Errno 2] No such file or directory: 
