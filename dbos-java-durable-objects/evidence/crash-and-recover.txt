@@ -1,0 +1,6 @@
+$ DO_CRASH_AT=after-part-1 mvn -q exec:java -Dexec.mainClass=dev.bytekumar.dbosobjects.example.AccountCrashDemo -Dexec.args="start"
+CRASH at after-part-1 (Runtime.halt, no shutdown hooks)
+$ mvn -q exec:java -Dexec.mainClass=dev.bytekumar.dbosobjects.example.AccountCrashDemo -Dexec.args="recover"
+recovered result 1000
+balance 1000
+ledger [part-1=500, part-2=1000]

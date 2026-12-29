@@ -1,0 +1,11 @@
+ function_id |         function_name         
+-------------+-------------------------------
+           0 | DBOS.updateWorkflowAttributes
+           1 | state.get:balance
+           2 | state.set:balance
+           3 | ledger.part-1
+           4 | state.get:balance
+           5 | state.set:balance
+           6 | ledger.part-2
+(7 rows)
+

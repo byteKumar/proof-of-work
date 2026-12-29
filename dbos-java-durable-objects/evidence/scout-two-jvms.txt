@@ -1,0 +1,7 @@
+$ mvn -q compile exec:java -Dexec.args="follow 'Postgres performance'"
+daily-reads now follows: Postgres performance
+$ mvn -q exec:java -Dexec.args="topic"
+daily-reads follows: Postgres performance
+$ mvn -q exec:java -Dexec.args="history"
+02cf6933-e747-4344-b6be-4e4c49e1403c  currentTopic()  SUCCESS
+0733e544-1036-43ce-ae84-8642b53daf11  follow(java.lang.String)  SUCCESS
