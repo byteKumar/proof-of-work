@@ -123,4 +123,4 @@ The outputs above are saved in `evidence/`.
 - `evidence/`: output of the commands above, from a clean copy against a fresh database
 - `WALKTHROUGH.md`: how it works, for me before a call
 
-About me: I'm finishing an MS in CS at Northeastern (December 2026) and was the lead TA for CS4530. This summer I built a predicate layer on PostgreSQL's analyzer and executor as an SDE intern on Amazon Redshift. GitHub: byteKumar.
+About me: I have an MS in CS from Northeastern (December 2026) and was the Lead TA for CS4530. This summer I built a predicate layer on PostgreSQL's analyzer and executor as an SDE intern on Amazon Redshift. GitHub: byteKumar.
