@@ -1,0 +1,53 @@
+Live page fetched 2026-12-30 ~17:05 UTC: https://www.lancedb.com/blog/benchmarking-random-access-in-lance
+Page shows: Chang She • March 14, 2023 • Engineering (see the screenshot)
+
+--- BlogPosting JSON-LD as served ---
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Benchmarking Random Access in Lance",
+  "description": "In this short blog post we’ll take you through some simple benchmarks to show the random access performance of Lance format. Get practical steps and examples from &#39;Benchmarking random access in Lance&#39;.",
+  "url": "/blog/benchmarking-random-access-in-lance",
+  "datePublished": "2026-12-24T02:30:31.926Z",
+  "dateModified": "2026-12-16T06:36:31.985Z",
+  "inLanguage": "en",
+  "image": "https://cdn.prod.website-files.com/69b2da72cae7eea2b0091d5f/6b22307eb29fdf70eec33e46_6b22306ba7bc4ff8f6edb898_hero-benchmarking-random-access-in-lance-b72d724.avif",
+  "author": {
+    "@type": "Person",
+    "name": "Engineering"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LanceDB",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://cdn.prod.website-files.com/69a866b324926425eccc4cf5/69ab0db86188576e86d098f7_c1b5a4653a6fa4cc4b2ff7641e1276b1_lanceDB_logo.avif"
+    }
+  }
+}
+
+--- after fix/blogposting-fix.mjs ---
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Benchmarking Random Access in Lance",
+  "description": "In this short blog post we’ll take you through some simple benchmarks to show the random access performance of Lance format. Get practical steps and examples from 'Benchmarking random access in Lance'.",
+  "url": "https://www.lancedb.com/blog/benchmarking-random-access-in-lance",
+  "datePublished": "2023-03-14",
+  "dateModified": "2026-12-16T06:36:31.985Z",
+  "inLanguage": "en",
+  "image": "https://cdn.prod.website-files.com/69b2da72cae7eea2b0091d5f/6b22307eb29fdf70eec33e46_6b22306ba7bc4ff8f6edb898_hero-benchmarking-random-access-in-lance-b72d724.avif",
+  "author": {
+    "@type": "Person",
+    "name": "Chang She",
+    "url": "https://www.lancedb.com/author/chang-she"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LanceDB",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://cdn.prod.website-files.com/69a866b324926425eccc4cf5/69ab0db86188576e86d098f7_c1b5a4653a6fa4cc4b2ff7641e1276b1_lanceDB_logo.avif"
+    }
+  }
+}

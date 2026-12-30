@@ -1,0 +1,1756 @@
+{
+  "summary": {
+    "pages": 60,
+    "withBlogPosting": 60,
+    "authorIsCategory": 0,
+    "authorMismatch": 0,
+    "pagesWithoutByline": 9,
+    "pagesWithVisibleDate": 51,
+    "dateMismatch": 0,
+    "datePublishedIn2026Dec": 7,
+    "ldUrlRelative": 0,
+    "entityInLdText": 0,
+    "ogTypeWebsite": 60,
+    "h1NotOne": 1,
+    "ldErrors": 0
+  },
+  "pages": {
+    "10-billion-vector-search.html": {
+      "visibleAuthors": [
+        "Yang Cen"
+      ],
+      "visibleDate": "2026-09-22",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/10-billion-vector-search",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Yang Cen"
+      ],
+      "ldAuthors": [
+        "Yang Cen"
+      ],
+      "ldDatePublished": "2026-09-22",
+      "ldDateModified": "2026-12-03T07:09:53.042Z",
+      "ldUrl": "https://www.lancedb.com/blog/10-billion-vector-search",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "a-metadata-benchmark-of-lance-delta-lake-and-iceberg-on-s3.html": {
+      "visibleAuthors": [
+        "Jack Ye"
+      ],
+      "visibleDate": "2026-06-09",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/a-metadata-benchmark-of-lance-delta-lake-and-iceberg-on-s3",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Jack Ye"
+      ],
+      "ldAuthors": [
+        "Jack Ye"
+      ],
+      "ldDatePublished": "2026-06-09",
+      "ldDateModified": "2026-12-16T06:36:33.665Z",
+      "ldUrl": "https://www.lancedb.com/blog/a-metadata-benchmark-of-lance-delta-lake-and-iceberg-on-s3",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "a-practical-guide-to-fine-tuning-embedding-models.html": {
+      "visibleAuthors": [
+        "Ayush Chaurasia"
+      ],
+      "visibleDate": "2024-03-25",
+      "categories": [
+        "Engineering",
+        "Training"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/a-practical-guide-to-fine-tuning-embedding-models",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Ayush Chaurasia"
+      ],
+      "ldAuthors": [
+        "Ayush Chaurasia"
+      ],
+      "ldDatePublished": "2024-03-25",
+      "ldDateModified": "2026-12-03T07:09:53.612Z",
+      "ldUrl": "https://www.lancedb.com/blog/a-practical-guide-to-fine-tuning-embedding-models",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "a-practical-guide-to-training-custom-rerankers.html": {
+      "visibleAuthors": [
+        "Ayush Chaurasia"
+      ],
+      "visibleDate": "2025-04-10",
+      "categories": [
+        "Training",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/a-practical-guide-to-training-custom-rerankers",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Ayush Chaurasia"
+      ],
+      "ldAuthors": [
+        "Ayush Chaurasia"
+      ],
+      "ldDatePublished": "2025-04-10",
+      "ldDateModified": "2026-12-03T07:09:49.341Z",
+      "ldUrl": "https://www.lancedb.com/blog/a-practical-guide-to-training-custom-rerankers",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "a-primer-on-text-chunking-and-its-types-a420efc96a13.html": {
+      "visibleAuthors": [
+        "Prashant Kumar"
+      ],
+      "visibleDate": "2023-10-24",
+      "categories": [
+        "Community",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/a-primer-on-text-chunking-and-its-types-a420efc96a13",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Prashant Kumar"
+      ],
+      "ldAuthors": [
+        "Prashant Kumar"
+      ],
+      "ldDatePublished": "2023-10-24",
+      "ldDateModified": "2026-12-16T06:36:29.079Z",
+      "ldUrl": "https://www.lancedb.com/blog/a-primer-on-text-chunking-and-its-types-a420efc96a13",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "accelerate-vector-search-applications-using-openvino-lancedb.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2023-12-06",
+      "categories": [
+        "Engineering",
+        "Feature Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/accelerate-vector-search-applications-using-openvino-lancedb",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2023-12-06",
+      "ldDateModified": "2026-12-03T07:09:54.294Z",
+      "ldUrl": "https://www.lancedb.com/blog/accelerate-vector-search-applications-using-openvino-lancedb",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "advanced-rag-precise-zero-shot-dense-retrieval-with-hyde-0946c54dfdcb.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2023-11-27",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/advanced-rag-precise-zero-shot-dense-retrieval-with-hyde-0946c54dfdcb",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2023-11-27",
+      "ldDateModified": "2026-12-16T06:36:30.592Z",
+      "ldUrl": "https://www.lancedb.com/blog/advanced-rag-precise-zero-shot-dense-retrieval-with-hyde-0946c54dfdcb",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "agentic-coding-as-community-stewardship.html": {
+      "visibleAuthors": [
+        "Xuanwo"
+      ],
+      "visibleDate": "2026-04-02",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/agentic-coding-as-community-stewardship",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Xuanwo"
+      ],
+      "ldAuthors": [
+        "Xuanwo"
+      ],
+      "ldDatePublished": "2026-04-02",
+      "ldDateModified": "2026-12-16T06:36:34.387Z",
+      "ldUrl": "https://www.lancedb.com/blog/agentic-coding-as-community-stewardship",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "agentic-rag-using-langgraph-building-a-simple-customer-support-autonomous-agent.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2025-01-26",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/agentic-rag-using-langgraph-building-a-simple-customer-support-autonomous-agent",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2025-01-26",
+      "ldDateModified": "2026-12-03T07:09:49.276Z",
+      "ldUrl": "https://www.lancedb.com/blog/agentic-rag-using-langgraph-building-a-simple-customer-support-autonomous-agent",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "ai-native-development-local-continue-lancedb.html": {
+      "visibleAuthors": [],
+      "visibleDate": null,
+      "categories": [],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/ai-native-development-local-continue-lancedb",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Ty Dunn"
+      ],
+      "ldAuthors": [],
+      "ldDatePublished": "2026-12-08T18:30:39.537Z",
+      "ldDateModified": "2026-12-08T18:30:39.537Z",
+      "ldUrl": "https://www.lancedb.com/blog/ai-native-development-local-continue-lancedb",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": null,
+      "dateGapDays": null,
+      "ldUrlRelative": false
+    },
+    "announcing-lance-sdk.html": {
+      "visibleAuthors": [
+        "Weston Pace"
+      ],
+      "visibleDate": "2025-12-15",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/announcing-lance-sdk",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Weston Pace"
+      ],
+      "ldAuthors": [
+        "Weston Pace"
+      ],
+      "ldDatePublished": "2025-12-15",
+      "ldDateModified": "2026-12-24T03:31:23.179Z",
+      "ldUrl": "https://www.lancedb.com/blog/announcing-lance-sdk",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "announcing-reverie-summit-2026.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2026-08-11",
+      "categories": [
+        "Announcement"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/announcing-reverie-summit-2026",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2026-08-11",
+      "ldDateModified": "2026-11-19T07:14:48.531Z",
+      "ldUrl": "https://www.lancedb.com/blog/announcing-reverie-summit-2026",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "anythingllms-competitive-edge-lancedb-for-seamless-rag-and-agent-workflows.html": {
+      "visibleAuthors": [],
+      "visibleDate": null,
+      "categories": [],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/anythingllms-competitive-edge-lancedb-for-seamless-rag-and-agent-workflows",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Ayush Chaurasia"
+      ],
+      "ldAuthors": [],
+      "ldDatePublished": "2026-11-20T17:37:01.823Z",
+      "ldDateModified": "2026-11-19T08:07:34.573Z",
+      "ldUrl": "https://www.lancedb.com/blog/anythingllms-competitive-edge-lancedb-for-seamless-rag-and-agent-workflows",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": null,
+      "dateGapDays": null,
+      "ldUrlRelative": false
+    },
+    "augmetec-finds-critical-evidence-faster.html": {
+      "visibleAuthors": [],
+      "visibleDate": null,
+      "categories": [],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/augmetec-finds-critical-evidence-faster",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Augmetec"
+      ],
+      "ldAuthors": [],
+      "ldDatePublished": "2026-12-09T05:16:30.762Z",
+      "ldDateModified": "2026-12-08T18:29:48.617Z",
+      "ldUrl": "https://www.lancedb.com/blog/augmetec-finds-critical-evidence-faster",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": null,
+      "dateGapDays": null,
+      "ldUrlRelative": false
+    },
+    "benchmarking-cohere-reranker-with-lancedb.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2024-05-07",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/benchmarking-cohere-reranker-with-lancedb",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2024-05-07",
+      "ldDateModified": "2026-12-16T06:36:31.183Z",
+      "ldUrl": "https://www.lancedb.com/blog/benchmarking-cohere-reranker-with-lancedb",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "benchmarking-lancedb-92b01032874a-2.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2023-12-17",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/benchmarking-lancedb-92b01032874a-2",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2023-12-17",
+      "ldDateModified": "2026-12-16T06:36:34.118Z",
+      "ldUrl": "https://www.lancedb.com/blog/benchmarking-lancedb-92b01032874a-2",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "benchmarking-random-access-in-lance.html": {
+      "visibleAuthors": [
+        "Chang She"
+      ],
+      "visibleDate": "2023-03-14",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/benchmarking-random-access-in-lance",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Chang She"
+      ],
+      "ldAuthors": [
+        "Chang She"
+      ],
+      "ldDatePublished": "2023-03-14",
+      "ldDateModified": "2026-12-16T06:36:31.985Z",
+      "ldUrl": "https://www.lancedb.com/blog/benchmarking-random-access-in-lance",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "better-rag-with-active-retrieval-augmented-generation-flare-3b66646e2a9f.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2023-11-17",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/better-rag-with-active-retrieval-augmented-generation-flare-3b66646e2a9f",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2023-11-17",
+      "ldDateModified": "2026-12-16T06:36:31.186Z",
+      "ldUrl": "https://www.lancedb.com/blog/better-rag-with-active-retrieval-augmented-generation-flare-3b66646e2a9f",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "branching-and-shallow-clone.html": {
+      "visibleAuthors": [
+        "Jack Ye"
+      ],
+      "visibleDate": "2026-02-16",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/branching-and-shallow-clone",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Jack Ye"
+      ],
+      "ldAuthors": [
+        "Jack Ye"
+      ],
+      "ldDatePublished": "2026-02-16",
+      "ldDateModified": "2026-12-24T03:29:52.626Z",
+      "ldUrl": "https://www.lancedb.com/blog/branching-and-shallow-clone",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "build-training-datasets-without-migrating-video-archive.html": {
+      "visibleAuthors": [
+        "Taylor Smith",
+        "Will Jones"
+      ],
+      "visibleDate": "2026-12-10",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/build-training-datasets-without-migrating-video-archive",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Taylor Smith",
+        "Will Jones"
+      ],
+      "ldAuthors": [
+        "Taylor Smith",
+        "Will Jones"
+      ],
+      "ldDatePublished": "2026-12-10",
+      "ldDateModified": "2026-12-16T06:36:28.591Z",
+      "ldUrl": "https://www.lancedb.com/blog/build-training-datasets-without-migrating-video-archive",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "building-a-storage-format-for-the-next-era-of-biology.html": {
+      "visibleAuthors": [
+        "Pavan Ramkumar"
+      ],
+      "visibleDate": "2026-04-13",
+      "categories": [
+        "Community",
+        "Applications"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/building-a-storage-format-for-the-next-era-of-biology",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Pavan Ramkumar"
+      ],
+      "ldAuthors": [
+        "Pavan Ramkumar"
+      ],
+      "ldDatePublished": "2026-04-13",
+      "ldDateModified": "2026-12-24T03:32:13.687Z",
+      "ldUrl": "https://www.lancedb.com/blog/building-a-storage-format-for-the-next-era-of-biology",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "building-rag-on-codebases-part-1.html": {
+      "visibleAuthors": [
+        "Sankalp Shubham"
+      ],
+      "visibleDate": "2024-11-06",
+      "categories": [
+        "Community",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/building-rag-on-codebases-part-1",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Sankalp Shubham"
+      ],
+      "ldAuthors": [
+        "Sankalp Shubham"
+      ],
+      "ldDatePublished": "2024-11-06",
+      "ldDateModified": "2026-12-24T03:29:25.079Z",
+      "ldUrl": "https://www.lancedb.com/blog/building-rag-on-codebases-part-1",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "building-rag-on-codebases-part-2.html": {
+      "visibleAuthors": [
+        "Sankalp Shubham"
+      ],
+      "visibleDate": "2024-11-07",
+      "categories": [
+        "Community",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/building-rag-on-codebases-part-2",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Sankalp Shubham"
+      ],
+      "ldAuthors": [
+        "Sankalp Shubham"
+      ],
+      "ldDatePublished": "2024-11-07",
+      "ldDateModified": "2026-12-08T18:31:12.941Z",
+      "ldUrl": "https://www.lancedb.com/blog/building-rag-on-codebases-part-2",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "case-study-coderabbit.html": {
+      "visibleAuthors": [],
+      "visibleDate": null,
+      "categories": [],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/case-study-coderabbit",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Qian Zhu"
+      ],
+      "ldAuthors": [],
+      "ldDatePublished": "2026-11-20T17:37:01.823Z",
+      "ldDateModified": "2026-11-19T07:17:00.591Z",
+      "ldUrl": "https://www.lancedb.com/blog/case-study-coderabbit",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": null,
+      "dateGapDays": null,
+      "ldUrlRelative": false
+    },
+    "case-study-cognee.html": {
+      "visibleAuthors": [],
+      "visibleDate": null,
+      "categories": [],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/case-study-cognee",
+      "h1Count": 1,
+      "indexAuthors": [
+        "David Myriel",
+        "Vasilije Markovic"
+      ],
+      "ldAuthors": [],
+      "ldDatePublished": "2026-12-24T03:30:25.444Z",
+      "ldDateModified": "2026-12-24T03:30:25.444Z",
+      "ldUrl": "https://www.lancedb.com/blog/case-study-cognee",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": null,
+      "dateGapDays": null,
+      "ldUrlRelative": false
+    },
+    "case-study-dosu.html": {
+      "visibleAuthors": [],
+      "visibleDate": null,
+      "categories": [],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/case-study-dosu",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Qian Zhu",
+        "Michael Ludden"
+      ],
+      "ldAuthors": [],
+      "ldDatePublished": "2026-12-24T03:30:44.975Z",
+      "ldDateModified": "2026-12-24T03:30:44.975Z",
+      "ldUrl": "https://www.lancedb.com/blog/case-study-dosu",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": null,
+      "dateGapDays": null,
+      "ldUrlRelative": false
+    },
+    "case-study-netflix.html": {
+      "visibleAuthors": [],
+      "visibleDate": null,
+      "categories": [],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/case-study-netflix",
+      "h1Count": 1,
+      "indexAuthors": [
+        "David Myriel"
+      ],
+      "ldAuthors": [],
+      "ldDatePublished": "2026-12-24T03:29:52.680Z",
+      "ldDateModified": "2026-12-24T03:29:52.680Z",
+      "ldUrl": "https://www.lancedb.com/blog/case-study-netflix",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": null,
+      "dateGapDays": null,
+      "ldUrlRelative": false
+    },
+    "chat-with-csv-excel-using-lancedb.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2024-06-30",
+      "categories": [
+        "Community",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/chat-with-csv-excel-using-lancedb",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2024-06-30",
+      "ldDateModified": "2026-12-16T06:36:29.570Z",
+      "ldUrl": "https://www.lancedb.com/blog/chat-with-csv-excel-using-lancedb",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "china-merchants-lancedb-story.html": {
+      "visibleAuthors": [],
+      "visibleDate": null,
+      "categories": [],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/china-merchants-lancedb-story",
+      "h1Count": 1,
+      "indexAuthors": [
+        "China Merchants Lion Rock AI Lab"
+      ],
+      "ldAuthors": [],
+      "ldDatePublished": "2026-12-24T02:30:31.926Z",
+      "ldDateModified": "2026-12-16T07:04:16.657Z",
+      "ldUrl": "https://www.lancedb.com/blog/china-merchants-lancedb-story",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": null,
+      "dateGapDays": null,
+      "ldUrlRelative": false
+    },
+    "chunking-analysis-which-is-the-right-chunking-approach-for-your-language.html": {
+      "visibleAuthors": [
+        "Shresth Shukla"
+      ],
+      "visibleDate": "2025-01-27",
+      "categories": [
+        "Community",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/chunking-analysis-which-is-the-right-chunking-approach-for-your-language",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Shresth Shukla"
+      ],
+      "ldAuthors": [
+        "Shresth Shukla"
+      ],
+      "ldDatePublished": "2025-01-27",
+      "ldDateModified": "2026-12-08T18:31:24.793Z",
+      "ldUrl": "https://www.lancedb.com/blog/chunking-analysis-which-is-the-right-chunking-approach-for-your-language",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "chunking-techniques-with-langchain-and-llamaindex.html": {
+      "visibleAuthors": [
+        "Prashant Kumar"
+      ],
+      "visibleDate": "2024-04-20",
+      "categories": [
+        "Community",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/chunking-techniques-with-langchain-and-llamaindex",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Prashant Kumar"
+      ],
+      "ldAuthors": [
+        "Prashant Kumar"
+      ],
+      "ldDatePublished": "2024-04-20",
+      "ldDateModified": "2026-12-16T06:36:32.969Z",
+      "ldUrl": "https://www.lancedb.com/blog/chunking-techniques-with-langchain-and-llamaindex",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "columnar-file-readers-in-depth-apis-and-fusion.html": {
+      "visibleAuthors": [
+        "Weston Pace"
+      ],
+      "visibleDate": "2024-06-18",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-apis-and-fusion",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Weston Pace"
+      ],
+      "ldAuthors": [
+        "Weston Pace"
+      ],
+      "ldDatePublished": "2024-06-18",
+      "ldDateModified": "2026-03-31T13:22:36.600Z",
+      "ldUrl": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-apis-and-fusion",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "columnar-file-readers-in-depth-backpressure.html": {
+      "visibleAuthors": [
+        "Weston Pace"
+      ],
+      "visibleDate": "2024-03-25",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-backpressure",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Weston Pace"
+      ],
+      "ldAuthors": [
+        "Weston Pace"
+      ],
+      "ldDatePublished": "2024-03-25",
+      "ldDateModified": "2026-12-24T03:31:23.152Z",
+      "ldUrl": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-backpressure",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "columnar-file-readers-in-depth-column-shredding.html": {
+      "visibleAuthors": [
+        "Weston Pace"
+      ],
+      "visibleDate": "2025-05-15",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-column-shredding",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Weston Pace"
+      ],
+      "ldAuthors": [
+        "Weston Pace"
+      ],
+      "ldDatePublished": "2025-05-15",
+      "ldDateModified": "2026-03-31T13:22:36.192Z",
+      "ldUrl": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-column-shredding",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "columnar-file-readers-in-depth-compression-transparency.html": {
+      "visibleAuthors": [
+        "Weston Pace"
+      ],
+      "visibleDate": "2025-04-29",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-compression-transparency",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Weston Pace"
+      ],
+      "ldAuthors": [
+        "Weston Pace"
+      ],
+      "ldDatePublished": "2025-04-29",
+      "ldDateModified": "2026-03-31T13:22:36.166Z",
+      "ldUrl": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-compression-transparency",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "columnar-file-readers-in-depth-repetition-definition-levels.html": {
+      "visibleAuthors": [
+        "Weston Pace"
+      ],
+      "visibleDate": "2025-06-02",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-repetition-definition-levels",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Weston Pace"
+      ],
+      "ldAuthors": [
+        "Weston Pace"
+      ],
+      "ldDatePublished": "2025-06-02",
+      "ldDateModified": "2026-04-01T14:14:26.998Z",
+      "ldUrl": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-repetition-definition-levels",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "columnar-file-readers-in-depth-structural-encoding.html": {
+      "visibleAuthors": [
+        "Weston Pace"
+      ],
+      "visibleDate": "2025-08-07",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-structural-encoding",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Weston Pace"
+      ],
+      "ldAuthors": [
+        "Weston Pace"
+      ],
+      "ldDatePublished": "2025-08-07",
+      "ldDateModified": "2026-12-24T03:31:22.581Z",
+      "ldUrl": "https://www.lancedb.com/blog/columnar-file-readers-in-depth-structural-encoding",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "convert-any-image-dataset-to-lance.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2024-04-10",
+      "categories": [
+        "Community"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/convert-any-image-dataset-to-lance",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2024-04-10",
+      "ldDateModified": "2026-12-24T03:31:42.516Z",
+      "ldUrl": "https://www.lancedb.com/blog/convert-any-image-dataset-to-lance",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "creating-a-fintech-agent.html": {
+      "visibleAuthors": [
+        "Vipul Maheshwari"
+      ],
+      "visibleDate": "2025-02-27",
+      "categories": [
+        "FinTech",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/creating-a-fintech-agent",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Vipul Maheshwari"
+      ],
+      "ldAuthors": [
+        "Vipul Maheshwari"
+      ],
+      "ldDatePublished": "2025-02-27",
+      "ldDateModified": "2026-12-16T06:36:29.538Z",
+      "ldUrl": "https://www.lancedb.com/blog/creating-a-fintech-agent",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "crewai-rebuilt-agent-memory-on-lancedb.html": {
+      "visibleAuthors": [],
+      "visibleDate": null,
+      "categories": [],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/crewai-rebuilt-agent-memory-on-lancedb",
+      "h1Count": 1,
+      "indexAuthors": [
+        "CrewAI"
+      ],
+      "ldAuthors": [],
+      "ldDatePublished": "2026-11-20T17:37:01.823Z",
+      "ldDateModified": "2026-11-19T08:07:34.576Z",
+      "ldUrl": "https://www.lancedb.com/blog/crewai-rebuilt-agent-memory-on-lancedb",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": null,
+      "dateGapDays": null,
+      "ldUrlRelative": false
+    },
+    "custom-dataset-for-llm-training-using-lance.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2024-03-08",
+      "categories": [
+        "Engineering",
+        "Training"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/custom-dataset-for-llm-training-using-lance",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2024-03-08",
+      "ldDateModified": "2026-12-03T07:09:56.563Z",
+      "ldUrl": "https://www.lancedb.com/blog/custom-dataset-for-llm-training-using-lance",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "data-loading-guide.html": {
+      "visibleAuthors": [
+        "Weston Pace"
+      ],
+      "visibleDate": "2026-08-17",
+      "categories": [
+        "Engineering",
+        "Training"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/data-loading-guide",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Weston Pace"
+      ],
+      "ldAuthors": [
+        "Weston Pace"
+      ],
+      "ldDatePublished": "2026-08-17",
+      "ldDateModified": "2026-12-16T06:36:32.953Z",
+      "ldUrl": "https://www.lancedb.com/blog/data-loading-guide",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "data-mining-challenge-in-physical-ai.html": {
+      "visibleAuthors": [
+        "Lei Xu"
+      ],
+      "visibleDate": "2026-09-10",
+      "categories": [
+        "Physical AI",
+        "Curation"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/data-mining-challenge-in-physical-ai",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Lei Xu"
+      ],
+      "ldAuthors": [
+        "Lei Xu"
+      ],
+      "ldDatePublished": "2026-09-10",
+      "ldDateModified": "2026-12-16T06:36:31.170Z",
+      "ldUrl": "https://www.lancedb.com/blog/data-mining-challenge-in-physical-ai",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "designing-a-table-format-for-ml-workloads.html": {
+      "visibleAuthors": [
+        "Weston Pace"
+      ],
+      "visibleDate": "2024-03-25",
+      "categories": [
+        "Engineering",
+        "Feature Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/designing-a-table-format-for-ml-workloads",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Weston Pace"
+      ],
+      "ldAuthors": [
+        "Weston Pace"
+      ],
+      "ldDatePublished": "2024-03-25",
+      "ldDateModified": "2026-12-03T07:09:56.526Z",
+      "ldUrl": "https://www.lancedb.com/blog/designing-a-table-format-for-ml-workloads",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "effortlessly-loading-and-processing-images-with-lance-a-code-walkthrough.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2024-03-29",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/effortlessly-loading-and-processing-images-with-lance-a-code-walkthrough",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2024-03-29",
+      "ldDateModified": "2026-12-08T18:32:28.926Z",
+      "ldUrl": "https://www.lancedb.com/blog/effortlessly-loading-and-processing-images-with-lance-a-code-walkthrough",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "enhance-rag-integrate-contextual-compression-and-filtering-for-precision-a29d4a810301.html": {
+      "visibleAuthors": [
+        "Kaushal Choudhary"
+      ],
+      "visibleDate": "2024-01-09",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/enhance-rag-integrate-contextual-compression-and-filtering-for-precision-a29d4a810301",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Kaushal Choudhary"
+      ],
+      "ldAuthors": [
+        "Kaushal Choudhary"
+      ],
+      "ldDatePublished": "2024-01-09",
+      "ldDateModified": "2026-12-03T07:09:55.309Z",
+      "ldUrl": "https://www.lancedb.com/blog/enhance-rag-integrate-contextual-compression-and-filtering-for-precision-a29d4a810301",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "faster-vlm-fine-tuning-with-materialized-model-features-in-lancedb.html": {
+      "visibleAuthors": [
+        "Prashanth Rao",
+        "Ayush Chaurasia"
+      ],
+      "visibleDate": "2026-06-24",
+      "categories": [
+        "Training",
+        "Feature Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/faster-vlm-fine-tuning-with-materialized-model-features-in-lancedb",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Prashanth Rao",
+        "Ayush Chaurasia"
+      ],
+      "ldAuthors": [
+        "Prashanth Rao",
+        "Ayush Chaurasia"
+      ],
+      "ldDatePublished": "2026-06-24",
+      "ldDateModified": "2026-12-16T06:36:29.262Z",
+      "ldUrl": "https://www.lancedb.com/blog/faster-vlm-fine-tuning-with-materialized-model-features-in-lancedb",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "feature-engineering-examples.html": {
+      "visibleAuthors": [
+        "Justin Miller"
+      ],
+      "visibleDate": "2026-08-06",
+      "categories": [
+        "Engineering",
+        "Feature Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/feature-engineering-examples",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Justin Miller"
+      ],
+      "ldAuthors": [
+        "Justin Miller"
+      ],
+      "ldDatePublished": "2026-08-06",
+      "ldDateModified": "2026-12-16T06:36:31.649Z",
+      "ldUrl": "https://www.lancedb.com/blog/feature-engineering-examples",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "feature-full-text-search.html": {
+      "visibleAuthors": [
+        "David Myriel"
+      ],
+      "visibleDate": "2025-08-11",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/feature-full-text-search",
+      "h1Count": 1,
+      "indexAuthors": [
+        "David Myriel"
+      ],
+      "ldAuthors": [
+        "David Myriel"
+      ],
+      "ldDatePublished": "2025-08-11",
+      "ldDateModified": "2026-12-24T03:29:52.665Z",
+      "ldUrl": "https://www.lancedb.com/blog/feature-full-text-search",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "feature-rabitq-quantization.html": {
+      "visibleAuthors": [
+        "David Myriel",
+        "Yang Cen"
+      ],
+      "visibleDate": "2025-09-17",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/feature-rabitq-quantization",
+      "h1Count": 1,
+      "indexAuthors": [
+        "David Myriel",
+        "Yang Cen"
+      ],
+      "ldAuthors": [
+        "David Myriel",
+        "Yang Cen"
+      ],
+      "ldDatePublished": "2025-09-17",
+      "ldDateModified": "2026-12-24T03:30:25.478Z",
+      "ldUrl": "https://www.lancedb.com/blog/feature-rabitq-quantization",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "file-readers-in-depth-parallelism-without-row-groups.html": {
+      "visibleAuthors": [
+        "Weston Pace"
+      ],
+      "visibleDate": "2024-05-14",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/file-readers-in-depth-parallelism-without-row-groups",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Weston Pace"
+      ],
+      "ldAuthors": [
+        "Weston Pace"
+      ],
+      "ldDatePublished": "2024-05-14",
+      "ldDateModified": "2026-12-24T03:32:47.300Z",
+      "ldUrl": "https://www.lancedb.com/blog/file-readers-in-depth-parallelism-without-row-groups",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "fluss-integration.html": {
+      "visibleAuthors": [
+        "Wayne Wang"
+      ],
+      "visibleDate": "2025-09-08",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/fluss-integration",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Wayne Wang"
+      ],
+      "ldAuthors": [
+        "Wayne Wang"
+      ],
+      "ldDatePublished": "2025-09-08",
+      "ldDateModified": "2026-12-24T03:31:23.162Z",
+      "ldUrl": "https://www.lancedb.com/blog/fluss-integration",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "from-bi-to-ai-lance-and-iceberg.html": {
+      "visibleAuthors": [
+        "Jack Ye",
+        "Prashanth Rao"
+      ],
+      "visibleDate": "2025-11-24",
+      "categories": [
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/from-bi-to-ai-lance-and-iceberg",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Jack Ye",
+        "Prashanth Rao"
+      ],
+      "ldAuthors": [
+        "Jack Ye",
+        "Prashanth Rao"
+      ],
+      "ldDatePublished": "2025-11-24",
+      "ldDateModified": "2026-12-24T03:31:22.663Z",
+      "ldUrl": "https://www.lancedb.com/blog/from-bi-to-ai-lance-and-iceberg",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "from-messy-pdfs-to-verifiable-answers-with-liteparse-and-lancedb.html": {
+      "visibleAuthors": [
+        "Prashanth Rao",
+        "Clelia Astra Bertelli"
+      ],
+      "visibleDate": "2026-07-06",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/from-messy-pdfs-to-verifiable-answers-with-liteparse-and-lancedb",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Prashanth Rao",
+        "Clelia Astra Bertelli"
+      ],
+      "ldAuthors": [
+        "Prashanth Rao",
+        "Clelia Astra Bertelli"
+      ],
+      "ldDatePublished": "2026-07-06",
+      "ldDateModified": "2026-12-16T06:36:33.676Z",
+      "ldUrl": "https://www.lancedb.com/blog/from-messy-pdfs-to-verifiable-answers-with-liteparse-and-lancedb",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "geneva-feature-engineering.html": {
+      "visibleAuthors": [
+        "Jonathan Hsieh"
+      ],
+      "visibleDate": "2025-08-21",
+      "categories": [
+        "Engineering",
+        "Feature Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.youtube.com/watch?v=4iKAOCw-_AA",
+      "h1Count": 2,
+      "indexAuthors": null,
+      "ldAuthors": [
+        "Jonathan Hsieh"
+      ],
+      "ldDatePublished": "2025-08-21",
+      "ldDateModified": "2026-12-24T03:31:23.099Z",
+      "ldUrl": "https://www.lancedb.com/blog/geneva-feature-engineering",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "geneva-twelvelabs.html": {
+      "visibleAuthors": [
+        "David Myriel"
+      ],
+      "visibleDate": "2025-09-16",
+      "categories": [
+        "Search and Retrieval",
+        "Feature Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/geneva-twelvelabs",
+      "h1Count": 1,
+      "indexAuthors": [
+        "David Myriel"
+      ],
+      "ldAuthors": [
+        "David Myriel"
+      ],
+      "ldDatePublished": "2025-09-16",
+      "ldDateModified": "2026-12-24T03:31:22.636Z",
+      "ldUrl": "https://www.lancedb.com/blog/geneva-twelvelabs",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "geo-support.html": {
+      "visibleAuthors": [
+        "Jack Ye"
+      ],
+      "visibleDate": "2026-02-25",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/geo-support",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Jack Ye"
+      ],
+      "ldAuthors": [
+        "Jack Ye"
+      ],
+      "ldDatePublished": "2026-02-25",
+      "ldDateModified": "2026-12-24T03:32:18.901Z",
+      "ldUrl": "https://www.lancedb.com/blog/geo-support",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "giving-back-to-open-source.html": {
+      "visibleAuthors": [
+        "Xuanwo",
+        "Taylor Smith"
+      ],
+      "visibleDate": "2026-09-29",
+      "categories": [
+        "Community",
+        "Engineering"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/giving-back-to-open-source",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Xuanwo",
+        "Taylor Smith"
+      ],
+      "ldAuthors": [
+        "Xuanwo",
+        "Taylor Smith"
+      ],
+      "ldDatePublished": "2026-09-29",
+      "ldDateModified": "2026-11-19T07:14:48.481Z",
+      "ldUrl": "https://www.lancedb.com/blog/giving-back-to-open-source",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "gpu-accelerated-indexing-in-lancedb-27558fa7eee5.html": {
+      "visibleAuthors": [
+        "LanceDB"
+      ],
+      "visibleDate": "2023-11-02",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/gpu-accelerated-indexing-in-lancedb-27558fa7eee5",
+      "h1Count": 1,
+      "indexAuthors": [
+        "LanceDB"
+      ],
+      "ldAuthors": [
+        "LanceDB"
+      ],
+      "ldDatePublished": "2023-11-02",
+      "ldDateModified": "2026-12-24T03:32:13.681Z",
+      "ldUrl": "https://www.lancedb.com/blog/gpu-accelerated-indexing-in-lancedb-27558fa7eee5",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    },
+    "graphrag-hierarchical-approach-to-retrieval-augmented-generation.html": {
+      "visibleAuthors": [
+        "Akash Desai"
+      ],
+      "visibleDate": "2024-03-25",
+      "categories": [
+        "Engineering",
+        "Search and Retrieval"
+      ],
+      "hasBlogPosting": true,
+      "ldError": null,
+      "ogType": "website",
+      "canonical": "https://www.lancedb.com/blog/graphrag-hierarchical-approach-to-retrieval-augmented-generation",
+      "h1Count": 1,
+      "indexAuthors": [
+        "Akash Desai"
+      ],
+      "ldAuthors": [
+        "Akash Desai"
+      ],
+      "ldDatePublished": "2024-03-25",
+      "ldDateModified": "2026-12-16T06:36:28.766Z",
+      "ldUrl": "https://www.lancedb.com/blog/graphrag-hierarchical-approach-to-retrieval-augmented-generation",
+      "authorIsCategory": false,
+      "authorMatchesPage": true,
+      "entityInLdText": false,
+      "dateMatchesPage": true,
+      "dateGapDays": 0,
+      "ldUrlRelative": false
+    }
+  }
+}
